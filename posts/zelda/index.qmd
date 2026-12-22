@@ -1,0 +1,33 @@
+---
+title: "Does Zelda sell the console? My midterm, one term later"
+description: "The first chart said the Wii U did not matter. Dividing by consoles sold moved it from last to fourth."
+date: 2026-12-22
+categories: [Midterm]
+image: /images/zelda.jpg
+---
+
+For my data visualization midterm I could choose any subject, and most of my work is about Morocco, the African Union and the United Nations. I chose Zelda.
+
+The question was simple. Nintendo launched two consoles with a Zelda game, the Wii in 2006 and the Switch in 2017, so does Zelda sell the console? I put together 16,692 video game titles, Nintendo's own figures and the review scores of the series.
+
+![Copies sold per title, by franchise. Zelda is in gold.](/images/zelda.jpg)
+
+## What I found
+
+The median Zelda game sold 2.9 million copies, against 160,000 for a game from another publisher. Per 100 consoles sold, the Switch leads with 46 Zelda copies, the Nintendo 64 has 33 and the GameCube has 32. The DS sold 154 million units and is last, with 5. Zelda does best on consoles with a smaller and more loyal audience.
+
+## The chart that was wrong
+
+My first version added up sales by platform, with rainbow colors and a cut axis. It made the Switch look dominant and the Wii U look irrelevant. That chart mostly showed how many people own a Switch. Dividing by consoles sold moved the Wii U from last to fourth. I kept the bad draft in the notebook on purpose, because it is the best lesson in it.
+
+## How I drew it
+
+I drew the review scores as heart containers, ten hearts per game, filled in quarters like the health bar. I gave gold to Zelda in every chart so that a reader learns the color once.
+
+The cleaning took care. There were 2,425 user scores saved as the text "tbd", Link's Awakening was dated a year early, and a Wii U remake was filed under the GameCube title, which broke my first join.
+
+## What I would improve
+
+The hardest part was deciding which numbers to trust. The open sales file has thousands of games, but it is made of estimates, stops in 2016 and leaves out digital copies. For The Wind Waker HD it says 1.79 million and Nintendo says 2.37 million. I would replace the estimates with Nintendo's numbers wherever they exist, and I would add the Switch 2 editions once Nintendo publishes them.
+
+The charts and the code are in [the notebook](https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/zelda/).

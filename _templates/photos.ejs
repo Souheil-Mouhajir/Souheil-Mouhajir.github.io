@@ -1,0 +1,5 @@
+```{=html}
+<% for (const item of items) { %>
+<% if (item.image) { %><figure class="print"><img src="<%- item.image %>" alt="<%= item.description %>"><figcaption class="listing-title"><%= item.title %></figcaption></figure><% } %>
+<% } %>
+```

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Souheil Mouhajir</title>
+<link>https://souheil-mouhajir.github.io/library.html</link>
+<atom:link href="https://souheil-mouhajir.github.io/library.xml" rel="self" type="application/rss+xml"/>
+<description>Writing and data projects on North Africa, the African Union and migration.</description>
+<image>
+<url>https://souheil-mouhajir.github.io/images/card.png</url>
+<title>Souheil Mouhajir</title>
+<link>https://souheil-mouhajir.github.io/library.html</link>
+<height>144</height>
+<width>144</width>
+</image>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Why remittances look useless until you account for income</title>
+  <dc:creator>Souheil Mouhajir</dc:creator>
+  <link>https://souheil-mouhajir.github.io/posts/remittances/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Migrants sent 596 billion dollars to low and middle income countries in 2023, more than all official development aid. A simple chart suggests that the money does little for the families who receive it. Across 115 economies, the correlation between remittances as a share of GDP and the death rate of children under five is only -0.13.</p>
+<p>The chart misleads because of who receives the money. Remittances go to poorer countries, and poverty raises child mortality by itself. The two effects cancel out.</p>
+<p>When countries with similar income are compared, the correlation becomes -0.41. Each extra percentage point of remittances in GDP goes with about 0.8 fewer deaths per 1,000 children. The odds of missing the UN target for child survival are 43 percent lower in the economies that depend on remittances.</p>
+<p>These numbers describe an association in one year, 2022. They do not prove that remittances save lives. They do show that the raw correlation is the wrong number to quote.</p>
+<p>I led the analysis for a team project at GW. The dashboard, <a href="https://souheil-mouhajir.github.io/money-sent-home/">Money sent home</a>, has the 115 economies and the data.</p>
+
+
+
+ ]]></description>
+  <category>Data note</category>
+  <guid>https://souheil-mouhajir.github.io/posts/remittances/</guid>
+  <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://souheil-mouhajir.github.io/images/money-sent-home.jpg" medium="image" type="image/jpeg" height="75" width="144"/>
+</item>
+<item>
+  <title>Morocco and Algeria usually vote the same way at the UN</title>
+  <dc:creator>Souheil Mouhajir</dc:creator>
+  <link>https://souheil-mouhajir.github.io/posts/same-vote/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Morocco and Algeria have no embassies in each other's capitals, and their land border has been closed since 1994. In the UN General Assembly, they cast the same ballot on 95.5 percent of the votes since 2000.</p>
+<p>I compared the 5,086 votes between 1962 and 2020 in which both countries took part. One voted yes and the other no only 88 times, and 23 of those votes came after 1990. The recent ones are about two subjects: the yearly resolution on decolonization, which covers Western Sahara and which Morocco has voted against every year since 2015, and human rights in Syria.</p>
+<p>The split shows when the United States says that a vote is important. On those votes, Morocco agrees with Washington 10.9 points more often than Algeria does. Algeria is 12 points closer to Russia and 11.5 points closer to China. Over all votes, the same gaps are between 1.5 and 3.3 points.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://souheil-mouhajir.github.io/images/important-votes.jpg" class="img-fluid figure-img"></p>
+<figcaption>Agreement with each capital on the votes that Washington calls important, 2000 to 2019.</figcaption>
+</figure>
+</div>
+<p>So the voting record of two rivals can look like that of two allies. The rivalry is in a small number of votes, and an average over the whole agenda hides it.</p>
+<p>The full paper is <a href="https://souheil-mouhajir.github.io/two-capitals-one-chamber/">Two capitals, one chamber</a>, with the data and the code.</p>
+
+
+
+ ]]></description>
+  <category>Data note</category>
+  <guid>https://souheil-mouhajir.github.io/posts/same-vote/</guid>
+  <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://souheil-mouhajir.github.io/images/important-votes.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
+</item>
+<item>
+  <title>Morocco grew by 3 million people, but not where my family comes from</title>
+  <dc:creator>Souheil Mouhajir</dc:creator>
+  <link>https://souheil-mouhajir.github.io/posts/where-morocco-grew/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Morocco counted 36,828,330 people in September 2024, which is 2,980,088 more than in 2014. That is a rate of 0.85 percent a year. My final project asked where those people went.</p>
+<p>Casablanca-Settat, Rabat-Salé-Kénitra and Tanger-Tétouan-Al Hoceima held 44 percent of Moroccans in 2014 and took 62 percent of the growth. The Oriental, Béni Mellal-Khénifra and Drâa-Tafilalet held 19 percent of the population and took 0.2 percent of it. Out of 75 provinces and prefectures, 22 lost people.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://souheil-mouhajir.github.io/images/new-moroccans.jpg" class="img-fluid figure-img"></p>
+<figcaption>Each circle is a province, sized by its 2024 population. Hatched circles lost people.</figcaption>
+</figure>
+</div>
+<section id="my-own-family-is-in-the-data" class="level2">
+<h2 class="anchored" data-anchor-id="my-own-family-is-in-the-data">My own family is in the data</h2>
+<p>My father's family comes from Tagounit, an oasis in the province of Zagora, and left it for Casablanca during a drought. My mother's family comes from the Nador region, and one branch of it left Khénifra.</p>
+<p>Zagora lost people between the two censuses, and so did Khénifra. Nador barely moved. The prefecture of Casablanca, where my father's family arrived, also shrank, because the growth has moved to the suburbs. Nouaceur and Médiouna, next door, doubled.</p>
+</section>
+<section id="the-line-i-do-not-trust" class="level2">
+<h2 class="anchored" data-anchor-id="the-line-i-do-not-trust">The line I do not trust</h2>
+<p>The title of the project is in English, Arabic and Tachelhit, and the 75 province names had to be matched across French, Arabic and English spellings.</p>
+<p>One result needs care. Regions that grew faster have lower unemployment (r = -0.74). When I removed one region, Dakhla-Oued Ed-Dahab, the interval around the slope included zero. The nice line leans on one point.</p>
+</section>
+<section id="what-i-would-improve" class="level2">
+<h2 class="anchored" data-anchor-id="what-i-would-improve">What I would improve</h2>
+<p>The census asks people where they lived before. If the Haut-Commissariat au Plan publishes that answer by province, I could draw real arrows between Casablanca and its suburbs, and I would no longer have to guess. I would also like unemployment by province, which would give me 75 points in place of 12.</p>
+<p>The maps, the code and the sources are in <a href="https://souheil-mouhajir.github.io/new-moroccans/">Where did the new Moroccans go?</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>Final</category>
+  <guid>https://souheil-mouhajir.github.io/posts/where-morocco-grew/</guid>
+  <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://souheil-mouhajir.github.io/images/new-moroccans.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
+</item>
+<item>
+  <title>Does Zelda sell the console? My midterm, one term later</title>
+  <dc:creator>Souheil Mouhajir</dc:creator>
+  <link>https://souheil-mouhajir.github.io/posts/zelda/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>For my data visualization midterm I could choose any subject, and most of my work is about Morocco, the African Union and the United Nations. I chose Zelda.</p>
+<p>The question was simple. Nintendo launched two consoles with a Zelda game, the Wii in 2006 and the Switch in 2017, so does Zelda sell the console? I put together 16,692 video game titles, Nintendo's own figures and the review scores of the series.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://souheil-mouhajir.github.io/images/zelda.jpg" class="img-fluid figure-img"></p>
+<figcaption>Copies sold per title, by franchise. Zelda is in gold.</figcaption>
+</figure>
+</div>
+<section id="what-i-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-i-found">What I found</h2>
+<p>The median Zelda game sold 2.9 million copies, against 160,000 for a game from another publisher. Per 100 consoles sold, the Switch leads with 46 Zelda copies, the Nintendo 64 has 33 and the GameCube has 32. The DS sold 154 million units and is last, with 5. Zelda does best on consoles with a smaller and more loyal audience.</p>
+</section>
+<section id="the-chart-that-was-wrong" class="level2">
+<h2 class="anchored" data-anchor-id="the-chart-that-was-wrong">The chart that was wrong</h2>
+<p>My first version added up sales by platform, with rainbow colors and a cut axis. It made the Switch look dominant and the Wii U look irrelevant. That chart mostly showed how many people own a Switch. Dividing by consoles sold moved the Wii U from last to fourth. I kept the bad draft in the notebook on purpose, because it is the best lesson in it.</p>
+</section>
+<section id="how-i-drew-it" class="level2">
+<h2 class="anchored" data-anchor-id="how-i-drew-it">How I drew it</h2>
+<p>I drew the review scores as heart containers, ten hearts per game, filled in quarters like the health bar. I gave gold to Zelda in every chart so that a reader learns the color once.</p>
+<p>The cleaning took care. There were 2,425 user scores saved as the text "tbd", Link's Awakening was dated a year early, and a Wii U remake was filed under the GameCube title, which broke my first join.</p>
+</section>
+<section id="what-i-would-improve" class="level2">
+<h2 class="anchored" data-anchor-id="what-i-would-improve">What I would improve</h2>
+<p>The hardest part was deciding which numbers to trust. The open sales file has thousands of games, but it is made of estimates, stops in 2016 and leaves out digital copies. For The Wind Waker HD it says 1.79 million and Nintendo says 2.37 million. I would replace the estimates with Nintendo's numbers wherever they exist, and I would add the Switch 2 editions once Nintendo publishes them.</p>
+<p>The charts and the code are in <a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/zelda/">the notebook</a>.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>Midterm</category>
+  <guid>https://souheil-mouhajir.github.io/posts/zelda/</guid>
+  <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://souheil-mouhajir.github.io/images/zelda.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
+</item>
+<item>
+  <title>What Spain&#39;s Sahara concession bought at Ceuta</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>Spain&#39;s 2022 shift on the Sahara bought Morocco&#39;s will to police the border. The crossing of 72,000 people in July 2026 showed that will is not control.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Morocco and Algeria after MINURSO</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>The risk of a direct clash before the end of 2027 is 10 percent. A sharper war of drones and rockets along the berm is the likely case.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Morocco&#39;s Atlantic offer ends on a road JNIM controls</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>Mali&#39;s sea route through Dakhla depends on the road from Kayes to Bamako, which JNIM has blockaded since 2025.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Over the Union&#39;s Head</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>The contest over Africa&#39;s critical minerals runs inside the continent, and the African Union is losing it.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>In the Maghreb, the great powers are the instruments</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>Morocco and Algeria use Washington, Beijing and Moscow in a rivalry that is first of all with each other.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Who finances the Sahara now that Europe will not</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>Gulf, Islamic and Chinese capital is filling the gap that a European court ruling left in Western Sahara.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Pourquoi le Sahel ne quitte pas le franc CFA</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>Mali, Burkina Faso and Niger have announced an exit since 2023, and its costs keep them in. In French.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Mon, 14 Sep 2026 23:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Rights on paper, barriers in practice</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>How diaspora institutions work as parallel welfare systems for migrants in the United States. Third place, 2026 Eckles Prize.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Wed, 02 Sep 2026 23:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Black sands: Egypt&#39;s vanishing radioactive minerals</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>A 2019 law keeps Egypt&#39;s monazite sands with companies tied to the army and outside civilian mining. With Jack Lindstrom.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Mon, 31 Aug 2026 23:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>From recognition to reality</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>How Washington is turning its recognition of Moroccan sovereignty over Western Sahara into practice.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Wed, 19 Aug 2026 23:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Sovereignty without a currency</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>What Mali, Burkina Faso and Niger can build while their money is still managed by the central bank in Dakar.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Fri, 14 Aug 2026 23:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Orientalism</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>Edward W. Said, 1978. How European scholarship and literature built an idea of the Orient.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Tue, 22 Dec 2026 18:12:58 GMT</pubDate>
+</item>
+<item>
+  <title>The Prophet</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>Kahlil Gibran, 1923. Twenty six prose poems on love, work, freedom and death.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Tue, 22 Dec 2026 18:12:58 GMT</pubDate>
+</item>
+<item>
+  <title>Border and Rule</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>Harsha Walia, 2021. Borders as a way to order labor, race and citizenship.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Tue, 22 Dec 2026 18:12:58 GMT</pubDate>
+</item>
+<item>
+  <title>Administrative Burden</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>Pamela Herd and Donald Moynihan, 2018. How paperwork decides who reaches a public service.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Tue, 22 Dec 2026 18:12:58 GMT</pubDate>
+</item>
+<item>
+  <title>Street-Level Bureaucracy</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>Michael Lipsky, 1980. How the officials at the counter make policy with their daily decisions.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Tue, 22 Dec 2026 18:12:58 GMT</pubDate>
+</item>
+</channel>
+</rss>

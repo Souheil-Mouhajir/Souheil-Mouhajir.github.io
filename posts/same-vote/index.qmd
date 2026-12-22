@@ -1,0 +1,19 @@
+---
+title: "Morocco and Algeria usually vote the same way at the UN"
+description: "The rivals cast the same ballot on 95.5 percent of General Assembly votes since 2000."
+date: 2026-12-22
+categories: [Data note]
+image: /images/important-votes.jpg
+---
+
+Morocco and Algeria have no embassies in each other's capitals, and their land border has been closed since 1994. In the UN General Assembly, they cast the same ballot on 95.5 percent of the votes since 2000.
+
+I compared the 5,086 votes between 1962 and 2020 in which both countries took part. One voted yes and the other no only 88 times, and 23 of those votes came after 1990. The recent ones are about two subjects: the yearly resolution on decolonization, which covers Western Sahara and which Morocco has voted against every year since 2015, and human rights in Syria.
+
+The split shows when the United States says that a vote is important. On those votes, Morocco agrees with Washington 10.9 points more often than Algeria does. Algeria is 12 points closer to Russia and 11.5 points closer to China. Over all votes, the same gaps are between 1.5 and 3.3 points.
+
+![Agreement with each capital on the votes that Washington calls important, 2000 to 2019.](/images/important-votes.jpg)
+
+So the voting record of two rivals can look like that of two allies. The rivalry is in a small number of votes, and an average over the whole agenda hides it.
+
+The full paper is [Two capitals, one chamber](https://souheil-mouhajir.github.io/two-capitals-one-chamber/), with the data and the code.

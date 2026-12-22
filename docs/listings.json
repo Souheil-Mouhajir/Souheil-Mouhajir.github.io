@@ -1,0 +1,25 @@
+[
+  {
+    "listing": "/journal.html",
+    "items": [
+      "/posts/making-this-desk/index.html"
+    ]
+  },
+  {
+    "listing": "/data.html",
+    "items": []
+  },
+  {
+    "listing": "/index.html",
+    "items": []
+  },
+  {
+    "listing": "/library.html",
+    "items": [
+      "/posts/remittances/index.html",
+      "/posts/same-vote/index.html",
+      "/posts/where-morocco-grew/index.html",
+      "/posts/zelda/index.html"
+    ]
+  }
+]

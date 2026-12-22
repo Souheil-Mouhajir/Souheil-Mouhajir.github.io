@@ -1,0 +1,7 @@
+```{=html}
+<ul class="diary list">
+<% for (const item of items) { %>
+<li <%= metadataAttrs(item) %>><a href="<%- item.path %>"><span class="t listing-title"><%= item.title %></span><span class="d"><%= item.description %></span><span class="m"><%= item.date %></span></a></li>
+<% } %>
+</ul>
+```

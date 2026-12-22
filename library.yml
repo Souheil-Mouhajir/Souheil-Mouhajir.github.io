@@ -1,0 +1,43 @@
+- title: "Orientalism"
+  author: "Edward W. Said"
+  description: "Edward W. Said, 1978. How European scholarship and literature built an idea of the Orient."
+  path: library.html#orientalism
+  review: true
+  source: "Said"
+- title: "The Prophet"
+  author: "Kahlil Gibran"
+  description: "Kahlil Gibran, 1923. Twenty six prose poems on love, work, freedom and death."
+  path: library.html#the-prophet
+  review: true
+  source: "Gibran"
+- title: "Border and Rule"
+  author: "Harsha Walia"
+  description: "Harsha Walia, 2021. Borders as a way to order labor, race and citizenship."
+  path: library.html#border-and-rule
+  review: true
+  source: "Walia"
+- title: "Administrative Burden"
+  author: "Pamela Herd and Donald Moynihan"
+  description: "Pamela Herd and Donald Moynihan, 2018. How paperwork decides who reaches a public service."
+  path: https://openlibrary.org/search?q=administrative+burden+herd+moynihan
+  source: "Herd, Moynihan"
+- title: "Street-Level Bureaucracy"
+  author: "Michael Lipsky"
+  description: "Michael Lipsky, 1980. How the officials at the counter make policy with their daily decisions."
+  path: https://openlibrary.org/search?q=street-level+bureaucracy+lipsky
+  source: "Lipsky"
+- title: "Longing for the Lost Caliphate"
+  author: "Mona Hassan"
+  description: "Mona Hassan, 2016. How Muslims remembered the caliphate after it fell in 1258 and in 1924."
+  path: https://openlibrary.org/search?q=longing+for+the+lost+caliphate+hassan
+  source: "Hassan"
+- title: "How Europe Underdeveloped Africa"
+  author: "Walter Rodney"
+  description: "Walter Rodney, 1972. How trade and colonial rule took labor and capital out of the continent."
+  path: https://openlibrary.org/search?q=how+europe+underdeveloped+africa+rodney
+  source: "Rodney"
+- title: "Imagined Communities"
+  author: "Benedict Anderson"
+  description: "Benedict Anderson, 1983. How print, maps and censuses taught people to think as nations."
+  path: https://openlibrary.org/search?q=imagined+communities+benedict+anderson
+  source: "Anderson"

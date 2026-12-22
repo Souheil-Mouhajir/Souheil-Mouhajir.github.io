@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Souheil Mouhajir</title>
+<link>https://souheil-mouhajir.github.io/journal.html</link>
+<atom:link href="https://souheil-mouhajir.github.io/journal.xml" rel="self" type="application/rss+xml"/>
+<description>Writing and data projects on North Africa, the African Union and migration.</description>
+<image>
+<url>https://souheil-mouhajir.github.io/images/card.png</url>
+<title>Souheil Mouhajir</title>
+<link>https://souheil-mouhajir.github.io/journal.html</link>
+<height>144</height>
+<width>144</width>
+</image>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Why my website is a desk</title>
+  <dc:creator>Souheil Mouhajir</dc:creator>
+  <link>https://souheil-mouhajir.github.io/posts/making-this-desk/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>The first version of this website was a list. It had my articles, my projects and a photo of me in a suit. Nothing was wrong with it, and it could have belonged to anyone.</p>
+<p>So I asked for something that feels like me. I have a black desk at home, and that became the plan. The books are my library, the laptop is where the data lives, and the notebook is this journal. There is mint tea, because a Moroccan desk needs mint tea. The desk has scratches, and one of them is worth a closer look.</p>
+<section id="what-is-on-the-wall" class="level2">
+<h2 class="anchored" data-anchor-id="what-is-on-the-wall">What is on the wall</h2>
+<p>There are the flags of Morocco, the United States and Washington, DC. There is a pennant for GW, where I study, and one for NTU in Singapore, where I spend the spring of 2027. The window shows the city I am in, and it gets dark when the city does. It follows me when I travel, so it may be Casablanca when you read this, or Meknes, where my mother is from.</p>
+<p>The radio knows the time too. It plays Fairuz in the morning and Umm Kulthum at night. The afternoons change with the day, from Nass El Ghiwane and Warda to French chanson and, on Saturdays, Europop. I will not take questions about Saturdays.</p>
+</section>
+<section id="what-i-learned" class="level2">
+<h2 class="anchored" data-anchor-id="what-i-learned">What I learned</h2>
+<p>I had help with the code, and the hard part was somewhere else. I had to say what I wanted, look at the result, and say why it was not me yet. That took more versions than I would like to admit.</p>
+<p>I also learned that a portfolio can be correct and still say nothing. My data work says what I can do. I wanted the rest of the room to say who is doing it.</p>
+</section>
+<section id="what-comes-next" class="level2">
+<h2 class="anchored" data-anchor-id="what-comes-next">What comes next</h2>
+<p>I will write here about Singapore: the first week, the classes and the food. The reviews of the books on the shelf have already started, with <em>Orientalism</em>, <em>The Prophet</em> and <em>Border and Rule</em>.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>Journal</category>
+  <guid>https://souheil-mouhajir.github.io/posts/making-this-desk/</guid>
+  <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://souheil-mouhajir.github.io/images/cities/casablanca.jpg" medium="image" type="image/jpeg" height="108" width="144"/>
+</item>
+<item>
+  <title>What Spain&#39;s Sahara concession bought at Ceuta</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>The Middle East and North Africa flagship of Third Institute, Edition 02.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Morocco and Algeria after MINURSO</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>Risk note for 2027.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Morocco&#39;s Atlantic offer ends on a road JNIM controls</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>Rise to Peace.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Over the Union&#39;s Head</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>Onero Institute.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Eckles Prize for First Year Research, third place</title>
+  <link>https://souheil-mouhajir.github.io/</link>
+  <description>The George Washington University.</description>
+  <guid>https://souheil-mouhajir.github.io/</guid>
+  <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>

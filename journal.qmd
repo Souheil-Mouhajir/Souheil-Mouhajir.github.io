@@ -1,0 +1,24 @@
+---
+title: "Journal"
+page-layout: full
+listing:
+  - id: entries
+    contents: ["posts/making-this-desk/index.qmd"]
+    template: _templates/entries.ejs
+    sort: "date desc"
+    date-format: "D MMMM YYYY"
+    feed: true
+  - id: timeline
+    contents: timeline.yml
+    template: _templates/timeline.ejs
+    sort: "date desc"
+    date-format: "MMMM YYYY"
+---
+
+::: {#entries}
+:::
+
+## In short
+
+::: {#timeline}
+:::

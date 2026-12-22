@@ -1,0 +1,58 @@
+---
+pagetitle: "Souheil Mouhajir"
+page-layout: custom
+body-classes: home
+include-after-body:
+  text: '<script src="desk.js"></script>'
+listing:
+  - id: window
+    contents: now.yml
+    template: _templates/window.ejs
+  - id: prints
+    contents: photos.yml
+    template: _templates/photos.ejs
+    sort: false
+  - id: working
+    contents: working.yml
+    template: _templates/working.ejs
+    sort: false
+---
+
+::::: {.scene}
+```{=html}
+<div class="intro"><h1>Souheil Mouhajir</h1>
+<p>I use data to measure how North African states bargain with the African Union and with outside powers, and I write about what the numbers show.</p></div>
+<img class="pin ma" src="images/desk/ma.webp" alt="Flag of Morocco">
+<img class="pin us" src="images/desk/us.webp" alt="Flag of the United States">
+<img class="pin dc" src="images/desk/dc.webp" alt="Flag of Washington, DC">
+<img class="pin gw" src="images/desk/gw.webp" alt="George Washington University pennant">
+<img class="pin ntu" src="images/desk/ntu.webp" alt="Nanyang Technological University pennant">
+```
+
+::: {#window}
+:::
+
+::: {#prints}
+:::
+
+```{=html}
+<div class="night" aria-hidden="true"></div>
+<div class="behind"><a class="thing library" href="library.html"><span class="label">Library</span><img src="images/desk/books.webp" alt=""></a></div>
+<div class="top"></div>
+<div class="glow" aria-hidden="true"></div>
+<div class="things">
+<button class="thing lamp" id="lamp" aria-pressed="false"><img src="images/desk/lamp.webp" alt=""><span class="label">Light</span></button>
+<a class="thing laptop" href="data.html"><img src="images/desk/laptop.webp" alt=""><span class="label">Data room</span></a>
+<button class="thing music" id="music" aria-pressed="false"><img src="images/desk/music.webp" alt=""><span class="label" id="track">Radio</span></button>
+<a class="thing frame" href="about.html"><img src="images/desk/frame.webp" alt="Souheil Mouhajir at a podium"><span class="label">About me</span></a>
+<a class="thing notebook" href="journal.html"><img src="images/desk/notebook.webp" alt=""><span class="label">Journal</span></a>
+<a class="thing tea" href="https://www.youtube.com/watch?v=6Fk04CSbE6w" target="_blank" rel="noopener"><img src="images/desk/tea.webp" alt=""><span class="label">Mint tea</span></a>
+<a class="thing cv" href="cv/Souheil_Mouhajir_CV.pdf"><img src="images/desk/clipboard.webp" alt=""><span class="label">CV</span></a>
+<button class="thing scratch" id="scratch" aria-label="A scratch on the desk"><img src="images/desk/scratch.webp" alt=""></button>
+</div>
+<div class="radio" id="radio" hidden><p id="playing"></p><div id="player"></div><p><a id="watch" href="https://www.youtube.com">Open on YouTube</a> <button id="stop">Turn off</button></p></div>
+```
+
+::: {#working}
+:::
+:::::

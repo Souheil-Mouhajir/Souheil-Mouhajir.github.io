@@ -1,0 +1,5 @@
+```{=html}
+<% for (const item of items) { %>
+<a class="window" href="<%- item.path %>" data-zone="<%- item.timezone %>" data-lat="<%- item.latitude %>" data-lon="<%- item.longitude %>"><img src="<%- item.image %>" alt="<%= item.description %>"><span class="sky"></span><span class="bars"></span><span class="label"><span class="listing-title"><%= item.title %></span> <span id="clock"></span></span></a>
+<% } %>
+```

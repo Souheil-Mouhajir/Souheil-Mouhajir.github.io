@@ -1,0 +1,12 @@
+---
+title: "Credits"
+page-layout: full
+---
+
+The laptop, lamp, bookcase, books, notebook, picture frame, clipboard, two of the televisions and the wood and plaster textures are by the artists of [Poly Haven](https://polyhaven.com), in the public domain (CC0).
+
+The other televisions are by Niklas König, Bruna Araujo, Diego González, TopSphere Media, PJ Gal-Szabo, Francisco Andreotti, Zulfugar Karimov and Stephen Monterroso, the tea tray is by Martin Zangerl and the radio is by Blend Archive, on [Unsplash](https://unsplash.com/license). The photographs in the window are by these photographers:
+
+{{< include _photos.md >}}
+
+The songs play from the YouTube channels of the artists.

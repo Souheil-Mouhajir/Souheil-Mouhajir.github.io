@@ -1,0 +1,17 @@
+---
+title: "Why remittances look useless until you account for income"
+description: "The raw correlation with child mortality is close to zero. Poverty hides the link."
+date: 2026-12-22
+categories: [Data note]
+image: /images/money-sent-home.jpg
+---
+
+Migrants sent 596 billion dollars to low and middle income countries in 2023, more than all official development aid. A simple chart suggests that the money does little for the families who receive it. Across 115 economies, the correlation between remittances as a share of GDP and the death rate of children under five is only -0.13.
+
+The chart misleads because of who receives the money. Remittances go to poorer countries, and poverty raises child mortality by itself. The two effects cancel out.
+
+When countries with similar income are compared, the correlation becomes -0.41. Each extra percentage point of remittances in GDP goes with about 0.8 fewer deaths per 1,000 children. The odds of missing the UN target for child survival are 43 percent lower in the economies that depend on remittances.
+
+These numbers describe an association in one year, 2022. They do not prove that remittances save lives. They do show that the raw correlation is the wrong number to quote.
+
+I led the analysis for a team project at GW. The dashboard, [Money sent home](https://souheil-mouhajir.github.io/money-sent-home/), has the 115 economies and the data.

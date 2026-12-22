@@ -1,0 +1,2 @@
+- Casablanca: AJ Alao, Unsplash
+- Meknes: othmane ferrah, Unsplash

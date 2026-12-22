@@ -1,0 +1,27 @@
+---
+title: "Why my website is a desk"
+description: "The first entry of this journal is about making the place where you are reading it."
+date: 2026-12-22
+categories: [Journal]
+image: /images/cities/casablanca.jpg
+---
+
+The first version of this website was a list. It had my articles, my projects and a photo of me in a suit. Nothing was wrong with it, and it could have belonged to anyone.
+
+So I asked for something that feels like me. I have a black desk at home, and that became the plan. The books are my library, the laptop is where the data lives, and the notebook is this journal. There is mint tea, because a Moroccan desk needs mint tea. The desk has scratches, and one of them is worth a closer look.
+
+## What is on the wall
+
+There are the flags of Morocco, the United States and Washington, DC. There is a pennant for GW, where I study, and one for NTU in Singapore, where I spend the spring of 2027. The window shows the city I am in, and it gets dark when the city does. It follows me when I travel, so it may be Casablanca when you read this, or Meknes, where my mother is from.
+
+The radio knows the time too. It plays Fairuz in the morning and Umm Kulthum at night. The afternoons change with the day, from Nass El Ghiwane and Warda to French chanson and, on Saturdays, Europop. I will not take questions about Saturdays.
+
+## What I learned
+
+I had help with the code, and the hard part was somewhere else. I had to say what I wanted, look at the result, and say why it was not me yet. That took more versions than I would like to admit.
+
+I also learned that a portfolio can be correct and still say nothing. My data work says what I can do. I wanted the rest of the room to say who is doing it.
+
+## What comes next
+
+I will write here about Singapore: the first week, the classes and the food. The reviews of the books on the shelf have already started, with *Orientalism*, *The Prophet* and *Border and Rule*.

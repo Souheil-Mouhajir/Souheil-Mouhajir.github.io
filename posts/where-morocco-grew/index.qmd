@@ -1,0 +1,31 @@
+---
+title: "Morocco grew by 3 million people, but not where my family comes from"
+description: "My final project followed the 2024 census through 75 provinces. Several of them are where my family comes from."
+date: 2026-12-22
+categories: [Final]
+image: /images/new-moroccans.jpg
+---
+
+Morocco counted 36,828,330 people in September 2024, which is 2,980,088 more than in 2014. That is a rate of 0.85 percent a year. My final project asked where those people went.
+
+Casablanca-Settat, Rabat-Salé-Kénitra and Tanger-Tétouan-Al Hoceima held 44 percent of Moroccans in 2014 and took 62 percent of the growth. The Oriental, Béni Mellal-Khénifra and Drâa-Tafilalet held 19 percent of the population and took 0.2 percent of it. Out of 75 provinces and prefectures, 22 lost people.
+
+![Each circle is a province, sized by its 2024 population. Hatched circles lost people.](/images/new-moroccans.jpg)
+
+## My own family is in the data
+
+My father's family comes from Tagounit, an oasis in the province of Zagora, and left it for Casablanca during a drought. My mother's family comes from the Nador region, and one branch of it left Khénifra.
+
+Zagora lost people between the two censuses, and so did Khénifra. Nador barely moved. The prefecture of Casablanca, where my father's family arrived, also shrank, because the growth has moved to the suburbs. Nouaceur and Médiouna, next door, doubled.
+
+## The line I do not trust
+
+The title of the project is in English, Arabic and Tachelhit, and the 75 province names had to be matched across French, Arabic and English spellings.
+
+One result needs care. Regions that grew faster have lower unemployment (r = -0.74). When I removed one region, Dakhla-Oued Ed-Dahab, the interval around the slope included zero. The nice line leans on one point.
+
+## What I would improve
+
+The census asks people where they lived before. If the Haut-Commissariat au Plan publishes that answer by province, I could draw real arrows between Casablanca and its suburbs, and I would no longer have to guess. I would also like unemployment by province, which would give me 75 points in place of 12.
+
+The maps, the code and the sources are in [Where did the new Moroccans go?](https://souheil-mouhajir.github.io/new-moroccans/)

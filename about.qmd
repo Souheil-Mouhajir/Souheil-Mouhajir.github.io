@@ -1,0 +1,45 @@
+---
+title: "About"
+page-layout: full
+---
+
+::::: {.about}
+:::: {.portrait}
+![](images/souheil.jpg){fig-alt="Souheil Mouhajir speaking at a podium"}
+
+[Download my CV (PDF)](cv/Souheil_Mouhajir_CV.pdf){.button}
+
+[souheil.mouhajir@gwmail.gwu.edu](mailto:souheil.mouhajir@gwmail.gwu.edu)
+::::
+
+:::: {}
+I am a student at the Elliott School of International Affairs at The George Washington University, where I study international affairs and data science with a minor in political science. I am from Casablanca. In spring 2027 I will be an exchange student at Nanyang Technological University in Singapore.
+
+My research is about North African foreign policy, the institutions of the African Union, migration governance and religious diplomacy. I work in Arabic, French, English and Spanish.
+
+## What I do now
+
+| | |
+|:--|:--|
+| Onero Institute | Co-Director, Africa Program |
+| Vanguard Think Tank | Research Analyst, Middle East and Africa |
+| Rise to Peace | Researcher |
+| Mozaic DMV | Researcher |
+| The Globe, GW | Associate Editor |
+| Elliott School DEI Council | Student representative |
+
+## Before
+
+| | |
+|:--|:--|
+| Demistef.AI | Technology Policy Intern, 2026 |
+| Moroccan Ministry of Foreign Affairs | Intern, European Affairs and African Union, 2026 |
+
+## Recognition
+
+| | |
+|:--|:--|
+| 2026 | Third place, Eckles Prize for First Year Research, GW |
+| 2026 | Researcher of the Semester, Middle East and Africa, Vanguard Think Tank |
+::::
+:::::

@@ -1,0 +1,9 @@
+```{=html}
+<ul class="entries list">
+<% for (const item of items) { const d = new Date(item.date); %>
+<li <%= metadataAttrs(item) %>><a href="<%- item.path %>"><span class="t listing-title"><%= item.title %></span>
+<span class="d"><%= item.description %></span>
+<span class="m"><%= item.source || (item.categories && item.categories[0]) || "" %><% if (item.date) { %>, <%= item.when || item.date %><% } %></span></a></li>
+<% } %>
+</ul>
+```

@@ -1,0 +1,8 @@
+```{=html}
+<ul class="grid list">
+<% for (const item of items) { %>
+<li <%= metadataAttrs(item) %>><a href="<%- item.path %>"><img src="<%- item.image %>" alt="" loading="lazy">
+<span class="t listing-title"><%= item.title %></span><span class="d"><%= item.description %></span></a></li>
+<% } %>
+</ul>
+```

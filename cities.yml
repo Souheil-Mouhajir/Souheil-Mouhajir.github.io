@@ -1,0 +1,14 @@
+Casablanca:
+  description: "The Hassan II Mosque, seen from the sea."
+  image: images/cities/casablanca.jpg
+  author: "AJ Alao, Unsplash"
+  timezone: Africa/Casablanca
+  latitude: 33.57
+  longitude: -7.59
+Meknes:
+  description: "Bab Mansour, on El Hedim square."
+  image: images/cities/meknes.jpg
+  author: "othmane ferrah, Unsplash"
+  timezone: Africa/Casablanca
+  latitude: 33.89
+  longitude: -5.55

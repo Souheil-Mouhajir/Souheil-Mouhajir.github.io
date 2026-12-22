@@ -1,0 +1,7 @@
+```{=html}
+<ul class="books list">
+<% for (const item of items) { const s = item.source || (item.categories && item.categories[0]) || ""; %>
+<li <%= metadataAttrs(item) %> style="flex-grow:<%= item.title.length > 47 ? 1.35 : item.title.length > 26 ? 1.1 : .85 %>"><a class="book<% if (item.review) { %> read<% } %>" href="<%- item.path %>" data-desc="<%= item.description %>" data-meta="<% if (item.review) { %>Click to read my review.<% } %><% if (item.date) { %><%= s %>, <%= item.when || item.date %><% } %>"><span class="bt listing-title"><%= item.title %></span><span class="bs"><%= s %></span></a></li>
+<% } %>
+</ul>
+```

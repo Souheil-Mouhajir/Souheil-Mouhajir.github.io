@@ -1,0 +1,17 @@
+---
+title: "Data room"
+page-layout: full
+body-classes: data-page
+listing:
+  id: projects
+  contents: [projects.yml, class.yml]
+  template: _templates/tvs.ejs
+  sort: false
+---
+
+:::: {.wall}
+::: {#projects}
+:::
+::::
+
+{{< include _votes.html >}}

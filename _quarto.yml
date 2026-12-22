@@ -1,0 +1,45 @@
+project:
+  type: website
+  output-dir: docs
+  resources: [cv/*.pdf, images, desk.js, shelf.js]
+  render: ["*.qmd", "posts/**/*.qmd"]
+website:
+  title: "Souheil Mouhajir"
+  description: "Writing and data projects on North Africa, the African Union and migration."
+  site-url: https://souheil-mouhajir.github.io
+  image: images/card.png
+  open-graph: true
+  twitter-card: true
+  search: false
+  navbar:
+    collapse: false
+    right:
+      - text: Journal
+        href: journal.qmd
+      - text: Data
+        href: data.qmd
+      - text: Library
+        href: library.qmd
+      - text: About
+        href: about.qmd
+  page-footer:
+    left: "Souheil Mouhajir, 2026"
+    right:
+      - text: Email
+        href: mailto:souheil.mouhajir@gwmail.gwu.edu
+      - text: LinkedIn
+        href: https://www.linkedin.com/in/souheil-mouhajir-b20165282
+      - text: GitHub
+        href: https://github.com/Souheil-Mouhajir
+      - text: RSS
+        href: journal.xml
+      - text: Credits
+        href: credits.qmd
+format:
+  html:
+    theme: [default, theme.scss, desk.scss]
+    toc: false
+    from: markdown-smart
+    title-block-categories: false
+    footnotes-hover: true
+    link-external-newwindow: false

@@ -1,0 +1,80 @@
+---
+title: "Library"
+page-layout: full
+body-classes: library-page
+include-after-body:
+  text: '<script src="shelf.js"></script>'
+listing:
+  - id: articles
+    contents: published.yml
+    template: _templates/books.ejs
+    sort: "date desc"
+    date-format: "D MMM YYYY"
+  - id: papers
+    contents: papers.yml
+    template: _templates/books.ejs
+    sort: "date desc"
+    date-format: "D MMM YYYY"
+  - id: notes
+    contents: ["posts/remittances/index.qmd", "posts/same-vote/index.qmd", "posts/where-morocco-grew/index.qmd", "posts/zelda/index.qmd", notes.yml]
+    template: _templates/books.ejs
+    sort: "date desc"
+    date-format: "D MMM YYYY"
+    feed: true
+  - id: books
+    contents: library.yml
+    template: _templates/books.ejs
+    sort: false
+  - id: french
+    contents: french.yml
+    template: _templates/books.ejs
+    sort: false
+  - id: arabic
+    contents: arabic.yml
+    template: _templates/books.ejs
+    sort: false
+---
+
+```{=html}
+<p class="caption" id="caption"></p>
+```
+
+::::: {.bookcase}
+:::: {.shelf}
+## Articles
+
+::: {#articles}
+:::
+::::
+
+:::: {.shelf .mine}
+## Papers and notes
+
+::: {#papers}
+:::
+
+::: {#notes}
+:::
+::::
+
+:::: {.shelf .others}
+## Books that inspire me
+
+::: {#books}
+:::
+::::
+
+:::: {.shelf .tongues}
+## En français et بالعربية
+
+::: {#french}
+:::
+
+::: {#arabic}
+:::
+::::
+:::::
+
+## What I thought of them
+
+{{< include _reviews.md >}}
