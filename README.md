@@ -10,6 +10,7 @@ This is the source of my personal website. It is built with [Quarto](https://qua
 - `posts/` has one folder per note or journal entry on this site.
 - `projects.yml` and `class.yml` have the data projects.
 - `index.qmd`, `desk.scss` and `desk.js` make the desk, and `images/desk/` has its objects.
+- `feeds.py` runs after each build and gives every entry of the RSS feeds its own link. `rss.qmd` is the page that explains the feed.
 - `about.qmd` has the biography, and `cv/` has the CV.
 - `docs/` is the built website, which GitHub Pages serves.
 

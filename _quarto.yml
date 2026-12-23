@@ -3,6 +3,7 @@ project:
   output-dir: docs
   resources: [cv/*.pdf, images, desk.js, shelf.js]
   render: ["*.qmd", "posts/**/*.qmd"]
+  post-render: python3 feeds.py
 website:
   title: "Souheil Mouhajir"
   description: "Writing and data projects on North Africa, the African Union and migration."
@@ -32,7 +33,7 @@ website:
       - text: GitHub
         href: https://github.com/Souheil-Mouhajir
       - text: RSS
-        href: journal.xml
+        href: rss.qmd
       - text: Credits
         href: credits.qmd
 format:

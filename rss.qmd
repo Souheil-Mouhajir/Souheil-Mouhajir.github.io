@@ -1,0 +1,12 @@
+---
+title: "Follow by RSS"
+page-layout: full
+---
+
+RSS sends new journal entries and articles to a reading app, without an email address or an account on this site.
+
+To follow this site, copy this address into an app such as Feedly, Inoreader or NetNewsWire:
+
+`https://souheil-mouhajir.github.io/journal.xml`
+
+The [feed itself](https://souheil-mouhajir.github.io/journal.xml) is a file for these apps, so a browser shows it as code.

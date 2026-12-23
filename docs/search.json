@@ -1,129 +1,45 @@
 [
   {
-    "objectID": "posts/zelda/index.html",
-    "href": "posts/zelda/index.html",
-    "title": "Does Zelda sell the console? My midterm, one term later",
+    "objectID": "rss.html",
+    "href": "rss.html",
+    "title": "Follow by RSS",
     "section": "",
-    "text": "For my data visualization midterm I could choose any subject, and most of my work is about Morocco, the African Union and the United Nations. I chose Zelda.\nThe question was simple. Nintendo launched two consoles with a Zelda game, the Wii in 2006 and the Switch in 2017, so does Zelda sell the console? I put together 16,692 video game titles, Nintendo's own figures and the review scores of the series."
+    "text": "RSS sends new journal entries and articles to a reading app, without an email address or an account on this site.\nTo follow this site, copy this address into an app such as Feedly, Inoreader or NetNewsWire:\nhttps://souheil-mouhajir.github.io/journal.xml\nThe feed itself is a file for these apps, so a browser shows it as code."
   },
   {
-    "objectID": "posts/zelda/index.html#what-i-found",
-    "href": "posts/zelda/index.html#what-i-found",
-    "title": "Does Zelda sell the console? My midterm, one term later",
-    "section": "What I found",
-    "text": "What I found\nThe median Zelda game sold 2.9 million copies, against 160,000 for a game from another publisher. Per 100 consoles sold, the Switch leads with 46 Zelda copies, the Nintendo 64 has 33 and the GameCube has 32. The DS sold 154 million units and is last, with 5. Zelda does best on consoles with a smaller and more loyal audience."
+    "objectID": "posts/where-morocco-grew/index.html",
+    "href": "posts/where-morocco-grew/index.html",
+    "title": "Morocco grew by 3 million people, but not where my family comes from",
+    "section": "",
+    "text": "Morocco counted 36,828,330 people in September 2024, which is 2,980,088 more than in 2014. That is a rate of 0.85 percent a year. My final project asked where those people went.\nCasablanca-Settat, Rabat-Salé-Kénitra and Tanger-Tétouan-Al Hoceima held 44 percent of Moroccans in 2014 and took 62 percent of the growth. The Oriental, Béni Mellal-Khénifra and Drâa-Tafilalet held 19 percent of the population and took 0.2 percent of it. Out of 75 provinces and prefectures, 22 lost people."
   },
   {
-    "objectID": "posts/zelda/index.html#the-chart-that-was-wrong",
-    "href": "posts/zelda/index.html#the-chart-that-was-wrong",
-    "title": "Does Zelda sell the console? My midterm, one term later",
-    "section": "The chart that was wrong",
-    "text": "The chart that was wrong\nMy first version added up sales by platform, with rainbow colors and a cut axis. It made the Switch look dominant and the Wii U look irrelevant. That chart mostly showed how many people own a Switch. Dividing by consoles sold moved the Wii U from last to fourth. I kept the bad draft in the notebook on purpose, because it is the best lesson in it."
+    "objectID": "posts/where-morocco-grew/index.html#my-own-family-is-in-the-data",
+    "href": "posts/where-morocco-grew/index.html#my-own-family-is-in-the-data",
+    "title": "Morocco grew by 3 million people, but not where my family comes from",
+    "section": "My own family is in the data",
+    "text": "My own family is in the data\nMy father's family comes from Tagounit, an oasis in the province of Zagora, and left it for Casablanca during a drought. My mother's family comes from the Nador region, and one branch of it left Khénifra.\nZagora lost people between the two censuses, and so did Khénifra. Nador barely moved. The prefecture of Casablanca, where my father's family arrived, also shrank, because the growth has moved to the suburbs. Nouaceur and Médiouna, next door, doubled."
   },
   {
-    "objectID": "posts/zelda/index.html#how-i-drew-it",
-    "href": "posts/zelda/index.html#how-i-drew-it",
-    "title": "Does Zelda sell the console? My midterm, one term later",
-    "section": "How I drew it",
-    "text": "How I drew it\nI drew the review scores as heart containers, ten hearts per game, filled in quarters like the health bar. I gave gold to Zelda in every chart so that a reader learns the color once.\nThe cleaning took care. There were 2,425 user scores saved as the text \"tbd\", Link's Awakening was dated a year early, and a Wii U remake was filed under the GameCube title, which broke my first join."
+    "objectID": "posts/where-morocco-grew/index.html#the-line-i-do-not-trust",
+    "href": "posts/where-morocco-grew/index.html#the-line-i-do-not-trust",
+    "title": "Morocco grew by 3 million people, but not where my family comes from",
+    "section": "The line I do not trust",
+    "text": "The line I do not trust\nThe title of the project is in English, Arabic and Tachelhit, and the 75 province names had to be matched across French, Arabic and English spellings.\nOne result needs care. Regions that grew faster have lower unemployment (r = -0.74). When I removed one region, Dakhla-Oued Ed-Dahab, the interval around the slope included zero. The nice line leans on one point."
   },
   {
-    "objectID": "posts/zelda/index.html#what-i-would-improve",
-    "href": "posts/zelda/index.html#what-i-would-improve",
-    "title": "Does Zelda sell the console? My midterm, one term later",
+    "objectID": "posts/where-morocco-grew/index.html#what-i-would-improve",
+    "href": "posts/where-morocco-grew/index.html#what-i-would-improve",
+    "title": "Morocco grew by 3 million people, but not where my family comes from",
     "section": "What I would improve",
-    "text": "What I would improve\nThe hardest part was deciding which numbers to trust. The open sales file has thousands of games, but it is made of estimates, stops in 2016 and leaves out digital copies. For The Wind Waker HD it says 1.79 million and Nintendo says 2.37 million. I would replace the estimates with Nintendo's numbers wherever they exist, and I would add the Switch 2 editions once Nintendo publishes them.\nThe charts and the code are in the notebook."
+    "text": "What I would improve\nThe census asks people where they lived before. If the Haut-Commissariat au Plan publishes that answer by province, I could draw real arrows between Casablanca and its suburbs, and I would no longer have to guess. I would also like unemployment by province, which would give me 75 points in place of 12.\nThe maps, the code and the sources are in Where did the new Moroccans go?"
   },
   {
-    "objectID": "posts/same-vote/index.html",
-    "href": "posts/same-vote/index.html",
-    "title": "Morocco and Algeria usually vote the same way at the UN",
+    "objectID": "posts/remittances/index.html",
+    "href": "posts/remittances/index.html",
+    "title": "Why remittances look useless until you account for income",
     "section": "",
-    "text": "Morocco and Algeria have no embassies in each other's capitals, and their land border has been closed since 1994. In the UN General Assembly, they cast the same ballot on 95.5 percent of the votes since 2000.\nI compared the 5,086 votes between 1962 and 2020 in which both countries took part. One voted yes and the other no only 88 times, and 23 of those votes came after 1990. The recent ones are about two subjects: the yearly resolution on decolonization, which covers Western Sahara and which Morocco has voted against every year since 2015, and human rights in Syria.\nThe split shows when the United States says that a vote is important. On those votes, Morocco agrees with Washington 10.9 points more often than Algeria does. Algeria is 12 points closer to Russia and 11.5 points closer to China. Over all votes, the same gaps are between 1.5 and 3.3 points.\n\n\n\nAgreement with each capital on the votes that Washington calls important, 2000 to 2019.\n\n\nSo the voting record of two rivals can look like that of two allies. The rivalry is in a small number of votes, and an average over the whole agenda hides it.\nThe full paper is Two capitals, one chamber, with the data and the code."
-  },
-  {
-    "objectID": "posts/making-this-desk/index.html",
-    "href": "posts/making-this-desk/index.html",
-    "title": "Why my website is a desk",
-    "section": "",
-    "text": "The first version of this website was a list. It had my articles, my projects and a photo of me in a suit. Nothing was wrong with it, and it could have belonged to anyone.\nSo I asked for something that feels like me. I have a black desk at home, and that became the plan. The books are my library, the laptop is where the data lives, and the notebook is this journal. There is mint tea, because a Moroccan desk needs mint tea. The desk has scratches, and one of them is worth a closer look."
-  },
-  {
-    "objectID": "posts/making-this-desk/index.html#what-is-on-the-wall",
-    "href": "posts/making-this-desk/index.html#what-is-on-the-wall",
-    "title": "Why my website is a desk",
-    "section": "What is on the wall",
-    "text": "What is on the wall\nThere are the flags of Morocco, the United States and Washington, DC. There is a pennant for GW, where I study, and one for NTU in Singapore, where I spend the spring of 2027. The window shows the city I am in, and it gets dark when the city does. It follows me when I travel, so it may be Casablanca when you read this, or Meknes, where my mother is from.\nThe radio knows the time too. It plays Fairuz in the morning and Umm Kulthum at night. The afternoons change with the day, from Nass El Ghiwane and Warda to French chanson and, on Saturdays, Europop. I will not take questions about Saturdays."
-  },
-  {
-    "objectID": "posts/making-this-desk/index.html#what-i-learned",
-    "href": "posts/making-this-desk/index.html#what-i-learned",
-    "title": "Why my website is a desk",
-    "section": "What I learned",
-    "text": "What I learned\nI had help with the code, and the hard part was somewhere else. I had to say what I wanted, look at the result, and say why it was not me yet. That took more versions than I would like to admit.\nI also learned that a portfolio can be correct and still say nothing. My data work says what I can do. I wanted the rest of the room to say who is doing it."
-  },
-  {
-    "objectID": "posts/making-this-desk/index.html#what-comes-next",
-    "href": "posts/making-this-desk/index.html#what-comes-next",
-    "title": "Why my website is a desk",
-    "section": "What comes next",
-    "text": "What comes next\nI will write here about Singapore: the first week, the classes and the food. The reviews of the books on the shelf have already started, with Orientalism, The Prophet and Border and Rule."
-  },
-  {
-    "objectID": "journal.html",
-    "href": "journal.html",
-    "title": "Journal",
-    "section": "",
-    "text": "Why my website is a deskThe first entry of this journal is about making the place where you are reading it.22 December 2026\n\n\nNo matching items"
-  },
-  {
-    "objectID": "journal.html#in-short",
-    "href": "journal.html#in-short",
-    "title": "Journal",
-    "section": "In short",
-    "text": "In short\n\n\n\nDecember 2026What Spain's Sahara concession bought at CeutaThe Middle East and North Africa flagship of Third Institute, Edition 02.\n\nResearcher of the SemesterMiddle East and Africa, Vanguard Think Tank.\n\nMorocco and Algeria after MINURSORisk note for 2027.\n\nMorocco's Atlantic offer ends on a road JNIM controlsRise to Peace.\n\nNovember 2026Over the Union's HeadOnero Institute.\n\nOctober 2026Eckles Prize for First Year Research, third placeThe George Washington University.\n\nSeptember 2026Associate Editor, The GlobeGW's undergraduate journal of international affairs.\n\nResearcher, Rise to Peace\n\nAugust 2026Research Analyst, Vanguard Think Tank\n\nJuly 2026Student representative, Elliott School DEI Council\n\nJune 2026Moroccan Ministry of Foreign AffairsIntern in the African Union directorate in June, then in the European Affairs directorate in July.\n\nTechnology Policy Intern, Demistef.AI\n\nMay 2026Co-Director of the Africa Program, Onero Institute\n\nMarch 2026Researcher, Mozaic DMV\n\nOctober 2025Program Fellow, Onero Institute\n\nAugust 2025First semester at The George Washington University\n\n\nNo matching items"
-  },
-  {
-    "objectID": "data.html",
-    "href": "data.html",
-    "title": "Data room",
-    "section": "",
-    "text": "Where did the new Moroccans go?Morocco gained 2.98 million people between 2014 and 2024. In 22 of its 75 provinces, the population fell.\n\nTwo capitals, one chamberMorocco and Algeria in the United Nations: 5,086 votes and 10,069 speeches, 1962 to 2025.\n\nMoney sent homeWhat remittances do for child survival in 115 economies once income is taken into account.\n\nCan a model hear the end of the Cold War?A classifier that tells UN speeches given before 1991 from later ones with 86 percent accuracy.\n\nDoes growth still mean carbon?In 164 countries, 1 percent more income per person goes with about 1.05 percent more CO2.\n\nWhere Morocco's jobs are missingUnemployment in the 12 regions, redrawn so that color blind readers can use the map.\n\nClosing the health gap across the MediterraneanThe life expectancy gap between five countries on each shore fell from 24.6 to 8.9 years between 1952 and 2025.\n\nDoes Zelda sell the console?How far one game series reaches into the audience of each Nintendo console.\n\nHow sure are we about carbon and income?Confidence intervals, prediction intervals and a bootstrap of the income slope.\n\nThe unemployment map, first versionCensus unemployment in the 12 regions of Morocco, mapped from the 2024 census.\n\nFive technology share pricesApple, Amazon, Google, IBM and Microsoft from 2000 to 2010, with annotated charts.\n\nRedesigning a misleading chartA 2012 Fox Business tax chart, its lie factor and an honest version.\n\nCleaning the Mauritania price dataFood prices cleaned, grouped by region and set against world commodity prices.\n\nFood prices in MauritaniaWorld Food Programme prices from 34 markets, 2003 to 2023.\n\nThree views of life expectancyThe same data in a histogram, a scatter plot and a heatmap.\n\nLife expectancy across countriesA first look at the Gapminder file, 1800 to 2024.\n\n\nNo matching items\n\n\n\n\n\n\n1966: China representation. Morocco yes, Algeria no.\n\n\n\n1966: Human rights, international covenant. Morocco yes, Algeria no.\n\n\n\n1967: China representation. Morocco yes, Algeria no.\n\n\n\n1968: Korea. Morocco yes, Algeria no.\n\n\n\n1968: Korea. Morocco yes, Algeria no.\n\n\n\n1969: Korea. Morocco yes, Algeria no.\n\n\n\n1969: Korea. Morocco yes, Algeria no.\n\n\n\n1970: Korea. Morocco yes, Algeria no.\n\n\n\n1970: Korea. Morocco yes, Algeria no.\n\n\n\n1970: Korea. Morocco yes, Algeria no.\n\n\n\n1971: Puerto rico. Morocco yes, Algeria no.\n\n\n\n1971: Korea. Morocco yes, Algeria no.\n\n\n\n1971: China representation. Morocco yes, Algeria no.\n\n\n\n1971: Undp, increase in gov. council. Morocco no, Algeria yes.\n\n\n\n1971: Disarmament, nuclear testing. Morocco yes, Algeria no.\n\n\n\n1971: Human environment. Morocco no, Algeria yes.\n\n\n\n1971: Sea bed. Morocco yes, Algeria no.\n\n\n\n1972: Korea. Morocco yes, Algeria no.\n\n\n\n1972: Budget estimates, 1973. Morocco yes, Algeria no.\n\n\n\n1972: Budget estimates, 1973. Morocco no, Algeria yes.\n\n\n\n1972: Scale of assessments. Morocco yes, Algeria no.\n\n\n\n1972: Poverty, unemployment. Morocco no, Algeria yes.\n\n\n\n1972: Sea bed. Morocco yes, Algeria no.\n\n\n\n1972: Unctad, trade agreements. Morocco no, Algeria yes.\n\n\n\n1973: Program budget, 1974-1975. Morocco yes, Algeria no.\n\n\n\n1973: Program budget, 1974-1975. Morocco yes, Algeria no.\n\n\n\n1974: Religious intolerance. Morocco no, Algeria yes.\n\n\n\n1974: Cambodia representation. Morocco yes, Algeria no.\n\n\n\n1974: Cambodia representation. Morocco yes, Algeria no.\n\n\n\n1974: Korea. Morocco yes, Algeria no.\n\n\n\n1975: Korea. Morocco yes, Algeria no.\n\n\n\n1975: Belize, self-determination. Morocco no, Algeria yes.\n\n\n\n1975: Saharan populations. Morocco yes, Algeria no.\n\n\n\n1976: East timor, self-determination. Morocco no, Algeria yes.\n\n\n\n1977: East timor, self-determination. Morocco no, Algeria yes.\n\n\n\n1978: Cyprus, missing persons. Morocco no, Algeria yes.\n\n\n\n1978: Western sahara. Morocco no, Algeria yes.\n\n\n\n1978: Western sahara. Morocco yes, Algeria no.\n\n\n\n1978: East timor, self-determination. Morocco no, Algeria yes.\n\n\n\n1979: Credentials committee, report. Morocco yes, Algeria no.\n\n\n\n1979: Western sahara. Morocco no, Algeria yes.\n\n\n\n1979: Self-determination. Morocco no, Algeria yes.\n\n\n\n1980: Madagascar, disputed islands. Morocco no, Algeria yes.\n\n\n\n1980: Human rights, el salvador. Morocco no, Algeria yes.\n\n\n\n1981: El salvador, internal intervention. Morocco no, Algeria yes.\n\n\n\n1981: Human rights, chile. Morocco no, Algeria yes.\n\n\n\n1981: Western sahara, negotiations. Morocco no, Algeria yes.\n\n\n\n1982: Human rights, chile. Morocco no, Algeria yes.\n\n\n\n1982: Human rights, guatemala. Morocco no, Algeria yes.\n\n\n\n1982: Human rights, el salvador. Morocco no, Algeria yes.\n\n\n\n1982: Human rights, purpose of. Morocco yes, Algeria no.\n\n\n\n1982: Western sahara, self-determination. Morocco no, Algeria yes.\n\n\n\n1982: East timor, self-determination. Morocco no, Algeria yes.\n\n\n\n1983: Human rights, guatemala. Morocco no, Algeria yes.\n\n\n\n1983: Human rights, chile. Morocco no, Algeria yes.\n\n\n\n1984: Human rights, el salvador. Morocco no, Algeria yes.\n\n\n\n1984: Human rights, guatemala. Morocco no, Algeria yes.\n\n\n\n1984: Human rights, chile. Morocco no, Algeria yes.\n\n\n\n1985: Human rights, guatemala. Morocco no, Algeria yes.\n\n\n\n1985: Human rights, chile. Morocco no, Algeria yes.\n\n\n\n1985: Western sahara. Morocco no, Algeria yes.\n\n\n\n1986: Human rights, afghanistan. Morocco yes, Algeria no.\n\n\n\n1986: Self-determination, implementation. Morocco no, Algeria yes.\n\n\n\n1987: Human rights, afghanistan. Morocco yes, Algeria no.\n\n\n\n1989: Human rights, chile. Morocco no, Algeria yes.\n\n\n\n1998: Human rights, iran. Morocco no, Algeria yes.\n\n\n\n2006: Situation of human rights in the democratic people's republi. Morocco yes, Algeria no.\n\n\n\n2006: Situation on human rights in myanmar: resolution. Morocco yes, Algeria no.\n\n\n\n2006: The president: i give the floor to the representative of myanmar. mr. swe (myanmar): i would like to thank the representative of t. Morocco yes, Algeria no.\n\n\n\n2007: Human rights, reports, democratic people's republic of korea. Morocco yes, Algeria no.\n\n\n\n2007: Human rights, myanmar, reports. Morocco yes, Algeria no.\n\n\n\n2008: Human rights, reports. Morocco yes, Algeria no.\n\n\n\n2008: Human rights, reports. Morocco yes, Algeria no.\n\n\n\n2009: Human rights, reports, democratic people's republic of korea. Morocco yes, Algeria no.\n\n\n\n2009: Human rights, reports, myanmar. Morocco yes, Algeria no.\n\n\n\n2010: Human rights, democratic people's republic of korea. Morocco yes, Algeria no.\n\n\n\n2011: Human rights--reports. Morocco yes, Algeria no.\n\n\n\n2015: Situation of human rights in the democratic people's republic of korea. Morocco yes, Algeria no.\n\n\n\n2015: Implementation of the declaration on the granting of independence to colonial countries and peoples. Morocco no, Algeria yes.\n\n\n\n2015: Situation of human rights in the syrian arab republic. Morocco yes, Algeria no.\n\n\n\n2016: Implementation of the declaration on the granting of independence to colonial countries and peoples. Morocco no, Algeria yes.\n\n\n\n2016: Situation of human rights in the syrian arab republic. Morocco yes, Algeria no.\n\n\n\n2017: Question of guam. Morocco no, Algeria yes.\n\n\n\n2017: Implementation of the declaration on the granting of independence to colonial countries and peoples. Morocco no, Algeria yes.\n\n\n\n2017: Situation of human rights in the syrian arab republic. Morocco yes, Algeria no.\n\n\n\n2018: Implementation of the declaration on the granting of independence to colonial countries and peoples. Morocco no, Algeria yes.\n\n\n\n2018: Situation of human rights in the syrian arab republic. Morocco yes, Algeria no.\n\n\n\n2019: Situation of human rights in the syrian arab republic. Morocco yes, Algeria no.\n\n196219701980199020002010\n\n\nEach square is a UN General Assembly vote in which both Morocco and Algeria took part, 5,086 in all. In the 88 red ones, one voted yes and the other voted no. Two capitals, one chamber"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "Download my CV (PDF)\nsouheil.mouhajir@gwmail.gwu.edu\n\n\nI am a student at the Elliott School of International Affairs at The George Washington University, where I study international affairs and data science with a minor in political science. I am from Casablanca. In spring 2027 I will be an exchange student at Nanyang Technological University in Singapore.\nMy research is about North African foreign policy, the institutions of the African Union, migration governance and religious diplomacy. I work in Arabic, French, English and Spanish.\n\n\n\n\n\nOnero Institute\nCo-Director, Africa Program\n\n\nVanguard Think Tank\nResearch Analyst, Middle East and Africa\n\n\nRise to Peace\nResearcher\n\n\nMozaic DMV\nResearcher\n\n\nThe Globe, GW\nAssociate Editor\n\n\nElliott School DEI Council\nStudent representative\n\n\n\n\n\n\n\n\n\n\n\n\n\nDemistef.AI\nTechnology Policy Intern, 2026\n\n\nMoroccan Ministry of Foreign Affairs\nIntern, European Affairs and African Union, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n2026\nThird place, Eckles Prize for First Year Research, GW\n\n\n2026\nResearcher of the Semester, Middle East and Africa, Vanguard Think Tank"
-  },
-  {
-    "objectID": "about.html#what-i-do-now",
-    "href": "about.html#what-i-do-now",
-    "title": "About",
-    "section": "",
-    "text": "Onero Institute\nCo-Director, Africa Program\n\n\nVanguard Think Tank\nResearch Analyst, Middle East and Africa\n\n\nRise to Peace\nResearcher\n\n\nMozaic DMV\nResearcher\n\n\nThe Globe, GW\nAssociate Editor\n\n\nElliott School DEI Council\nStudent representative"
-  },
-  {
-    "objectID": "about.html#before",
-    "href": "about.html#before",
-    "title": "About",
-    "section": "",
-    "text": "Demistef.AI\nTechnology Policy Intern, 2026\n\n\nMoroccan Ministry of Foreign Affairs\nIntern, European Affairs and African Union, 2026"
-  },
-  {
-    "objectID": "about.html#recognition",
-    "href": "about.html#recognition",
-    "title": "About",
-    "section": "",
-    "text": "2026\nThird place, Eckles Prize for First Year Research, GW\n\n\n2026\nResearcher of the Semester, Middle East and Africa, Vanguard Think Tank"
-  },
-  {
-    "objectID": "credits.html",
-    "href": "credits.html",
-    "title": "Credits",
-    "section": "",
-    "text": "The laptop, lamp, bookcase, books, notebook, picture frame, clipboard, two of the televisions and the wood and plaster textures are by the artists of Poly Haven, in the public domain (CC0).\nThe other televisions are by Niklas König, Bruna Araujo, Diego González, TopSphere Media, PJ Gal-Szabo, Francisco Andreotti, Zulfugar Karimov and Stephen Monterroso, the tea tray is by Martin Zangerl and the radio is by Blend Archive, on Unsplash. The photographs in the window are by these photographers:\n\nCasablanca: AJ Alao, Unsplash\nMeknes: othmane ferrah, Unsplash\n\nThe songs play from the YouTube channels of the artists."
+    "text": "Migrants sent 596 billion dollars to low and middle income countries in 2023, more than all official development aid. A simple chart suggests that the money does little for the families who receive it. Across 115 economies, the correlation between remittances as a share of GDP and the death rate of children under five is only -0.13.\nThe chart misleads because of who receives the money. Remittances go to poorer countries, and poverty raises child mortality by itself. The two effects cancel out.\nWhen countries with similar income are compared, the correlation becomes -0.41. Each extra percentage point of remittances in GDP goes with about 0.8 fewer deaths per 1,000 children. The odds of missing the UN target for child survival are 43 percent lower in the economies that depend on remittances.\nThese numbers describe an association in one year, 2022. They do not prove that remittances save lives. They do show that the raw correlation is the wrong number to quote.\nI led the analysis for a team project at GW. The dashboard, Money sent home, has the 115 economies and the data."
   },
   {
     "objectID": "library.html#articles",
@@ -161,38 +77,129 @@
     "text": "What I thought of them\n\n\n\nOrientalism, Edward W. Said (1978)\nI thought this would be a book about the Middle East, and it is mostly a book about Europe. Said says the Orient of the scholars and novelists was something they largely made up, and that it helped Britain and France rule the real one. The part I keep going back to is Flaubert in Egypt with Kuchuk Hanem. He talks about her and for her, and somehow she ends up standing for every woman in the region. Since then I can't read anything on North Africa without checking who actually gets to speak. I do have problems with it. Said admits he skips the Germans, and that is a big thing to skip, because they led the field for much of the nineteenth century without an Arab colony to run. He also makes very different writers sound like the same person. And honestly, Kuchuk Hanem doesn't get to speak in his book either. It is slow in places, and I'd still tell anyone studying the region to read it.\n\n\n\n\nThe Prophet, Kahlil Gibran (1923)\nI'd say don't read this one in a single evening, even though you easily could. Almustafa is about to sail home after twelve years in Orphalese, and people stop him to ask about love, work, their children, death. It's a bit sad that they only ask once he is leaving. My favorite chapter is the one on children: \"Your children are not your children.\" I think a lot of parents would argue with that, and I like it for that reason. The trouble is that after ten chapters you can see the trick coming. Joy is really sorrow, giving is really receiving, and nobody in the city ever tells him he's wrong. \"Work is love made visible\" is lovely, but try saying it to someone on a night shift. It is also funny to read right after Said, because Gibran wrote it in English, in New York, and his wise man from the East is exactly what American readers wanted. I still love it, one chapter at a time.\n\n\n\n\nBorder and Rule, Harsha Walia (2021)\nThis book made me angry, and I think it is supposed to. Walia's point is that a border does much more than keep people out. It also decides who can be let in and paid less, and she follows that idea from the US and Mexico to Australia, Europe, and the kafala system in the Gulf. The Gulf and Canada chapters were the best for me, because they show that a legal visa can trap someone too. She also refuses to call it a \"migrant crisis\", and asks what pushed people to leave in the first place. What bothered me is that it goes very fast. Some countries get a few pages when they need a chapter, and it often sounds like it's talking to people who already agree. States that guard Europe's borders, like Morocco, come across mostly as subcontractors, when they negotiate with interests of their own. She wants a world without borders, and I finished the book still not knowing how that would work. I don't agree with all of it, but it changed the questions I ask."
   },
   {
-    "objectID": "posts/remittances/index.html",
-    "href": "posts/remittances/index.html",
-    "title": "Why remittances look useless until you account for income",
+    "objectID": "credits.html",
+    "href": "credits.html",
+    "title": "Credits",
     "section": "",
-    "text": "Migrants sent 596 billion dollars to low and middle income countries in 2023, more than all official development aid. A simple chart suggests that the money does little for the families who receive it. Across 115 economies, the correlation between remittances as a share of GDP and the death rate of children under five is only -0.13.\nThe chart misleads because of who receives the money. Remittances go to poorer countries, and poverty raises child mortality by itself. The two effects cancel out.\nWhen countries with similar income are compared, the correlation becomes -0.41. Each extra percentage point of remittances in GDP goes with about 0.8 fewer deaths per 1,000 children. The odds of missing the UN target for child survival are 43 percent lower in the economies that depend on remittances.\nThese numbers describe an association in one year, 2022. They do not prove that remittances save lives. They do show that the raw correlation is the wrong number to quote.\nI led the analysis for a team project at GW. The dashboard, Money sent home, has the 115 economies and the data."
+    "text": "The laptop, lamp, bookcase, books, notebook, picture frame, clipboard, two of the televisions and the wood and plaster textures are by the artists of Poly Haven, in the public domain (CC0).\nThe other televisions are by Niklas König, Bruna Araujo, Diego González, TopSphere Media, PJ Gal-Szabo, Francisco Andreotti, Zulfugar Karimov and Stephen Monterroso, the tea tray is by Martin Zangerl and the radio is by Blend Archive, on Unsplash. The photographs in the window are by these photographers:\n\nCasablanca: AJ Alao, Unsplash\nMeknes: othmane ferrah, Unsplash\n\nThe songs play from the YouTube channels of the artists."
   },
   {
-    "objectID": "posts/where-morocco-grew/index.html",
-    "href": "posts/where-morocco-grew/index.html",
-    "title": "Morocco grew by 3 million people, but not where my family comes from",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
     "section": "",
-    "text": "Morocco counted 36,828,330 people in September 2024, which is 2,980,088 more than in 2014. That is a rate of 0.85 percent a year. My final project asked where those people went.\nCasablanca-Settat, Rabat-Salé-Kénitra and Tanger-Tétouan-Al Hoceima held 44 percent of Moroccans in 2014 and took 62 percent of the growth. The Oriental, Béni Mellal-Khénifra and Drâa-Tafilalet held 19 percent of the population and took 0.2 percent of it. Out of 75 provinces and prefectures, 22 lost people."
+    "text": "Download my CV (PDF)\nsouheil.mouhajir@gwmail.gwu.edu\n\n\nI am a student at the Elliott School of International Affairs at The George Washington University, where I study international affairs and data science with a minor in political science. I am from Casablanca. In spring 2027 I will be an exchange student at Nanyang Technological University in Singapore.\nMy research is about North African foreign policy, the institutions of the African Union, migration governance and religious diplomacy. I work in Arabic, French, English and Spanish.\n\n\n\n\n\nOnero Institute\nCo-Director, Africa Program\n\n\nVanguard Think Tank\nResearch Analyst, Middle East and Africa\n\n\nRise to Peace\nResearcher\n\n\nMozaic DMV\nResearcher\n\n\nThe Globe, GW\nAssociate Editor\n\n\nElliott School DEI Council\nStudent representative\n\n\n\n\n\n\n\n\n\n\n\n\n\nDemistef.AI\nTechnology Policy Intern, 2026\n\n\nMoroccan Ministry of Foreign Affairs\nIntern, European Affairs and African Union, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\n2026\nThird place, Eckles Prize for First Year Research, GW\n\n\n2026\nResearcher of the Semester, Middle East and Africa, Vanguard Think Tank"
   },
   {
-    "objectID": "posts/where-morocco-grew/index.html#my-own-family-is-in-the-data",
-    "href": "posts/where-morocco-grew/index.html#my-own-family-is-in-the-data",
-    "title": "Morocco grew by 3 million people, but not where my family comes from",
-    "section": "My own family is in the data",
-    "text": "My own family is in the data\nMy father's family comes from Tagounit, an oasis in the province of Zagora, and left it for Casablanca during a drought. My mother's family comes from the Nador region, and one branch of it left Khénifra.\nZagora lost people between the two censuses, and so did Khénifra. Nador barely moved. The prefecture of Casablanca, where my father's family arrived, also shrank, because the growth has moved to the suburbs. Nouaceur and Médiouna, next door, doubled."
+    "objectID": "about.html#what-i-do-now",
+    "href": "about.html#what-i-do-now",
+    "title": "About",
+    "section": "",
+    "text": "Onero Institute\nCo-Director, Africa Program\n\n\nVanguard Think Tank\nResearch Analyst, Middle East and Africa\n\n\nRise to Peace\nResearcher\n\n\nMozaic DMV\nResearcher\n\n\nThe Globe, GW\nAssociate Editor\n\n\nElliott School DEI Council\nStudent representative"
   },
   {
-    "objectID": "posts/where-morocco-grew/index.html#the-line-i-do-not-trust",
-    "href": "posts/where-morocco-grew/index.html#the-line-i-do-not-trust",
-    "title": "Morocco grew by 3 million people, but not where my family comes from",
-    "section": "The line I do not trust",
-    "text": "The line I do not trust\nThe title of the project is in English, Arabic and Tachelhit, and the 75 province names had to be matched across French, Arabic and English spellings.\nOne result needs care. Regions that grew faster have lower unemployment (r = -0.74). When I removed one region, Dakhla-Oued Ed-Dahab, the interval around the slope included zero. The nice line leans on one point."
+    "objectID": "about.html#before",
+    "href": "about.html#before",
+    "title": "About",
+    "section": "",
+    "text": "Demistef.AI\nTechnology Policy Intern, 2026\n\n\nMoroccan Ministry of Foreign Affairs\nIntern, European Affairs and African Union, 2026"
   },
   {
-    "objectID": "posts/where-morocco-grew/index.html#what-i-would-improve",
-    "href": "posts/where-morocco-grew/index.html#what-i-would-improve",
-    "title": "Morocco grew by 3 million people, but not where my family comes from",
+    "objectID": "about.html#recognition",
+    "href": "about.html#recognition",
+    "title": "About",
+    "section": "",
+    "text": "2026\nThird place, Eckles Prize for First Year Research, GW\n\n\n2026\nResearcher of the Semester, Middle East and Africa, Vanguard Think Tank"
+  },
+  {
+    "objectID": "data.html",
+    "href": "data.html",
+    "title": "Data room",
+    "section": "",
+    "text": "Where did the new Moroccans go?Morocco gained 2.98 million people between 2014 and 2024. In 22 of its 75 provinces, the population fell.\n\nTwo capitals, one chamberMorocco and Algeria in the United Nations: 5,086 votes and 10,069 speeches, 1962 to 2025.\n\nMoney sent homeWhat remittances do for child survival in 115 economies once income is taken into account.\n\nCan a model hear the end of the Cold War?A classifier that tells UN speeches given before 1991 from later ones with 86 percent accuracy.\n\nDoes growth still mean carbon?In 164 countries, 1 percent more income per person goes with about 1.05 percent more CO2.\n\nWhere Morocco's jobs are missingUnemployment in the 12 regions, redrawn so that color blind readers can use the map.\n\nClosing the health gap across the MediterraneanThe life expectancy gap between five countries on each shore fell from 24.6 to 8.9 years between 1952 and 2025.\n\nDoes Zelda sell the console?How far one game series reaches into the audience of each Nintendo console.\n\nHow sure are we about carbon and income?Confidence intervals, prediction intervals and a bootstrap of the income slope.\n\nThe unemployment map, first versionCensus unemployment in the 12 regions of Morocco, mapped from the 2024 census.\n\nFive technology share pricesApple, Amazon, Google, IBM and Microsoft from 2000 to 2010, with annotated charts.\n\nRedesigning a misleading chartA 2012 Fox Business tax chart, its lie factor and an honest version.\n\nCleaning the Mauritania price dataFood prices cleaned, grouped by region and set against world commodity prices.\n\nFood prices in MauritaniaWorld Food Programme prices from 34 markets, 2003 to 2023.\n\nThree views of life expectancyThe same data in a histogram, a scatter plot and a heatmap.\n\nLife expectancy across countriesA first look at the Gapminder file, 1800 to 2024.\n\n\nNo matching items\n\n\n\n\n\n\n1966: China representation. Morocco yes, Algeria no.\n\n\n\n1966: Human rights, international covenant. Morocco yes, Algeria no.\n\n\n\n1967: China representation. Morocco yes, Algeria no.\n\n\n\n1968: Korea. Morocco yes, Algeria no.\n\n\n\n1968: Korea. Morocco yes, Algeria no.\n\n\n\n1969: Korea. Morocco yes, Algeria no.\n\n\n\n1969: Korea. Morocco yes, Algeria no.\n\n\n\n1970: Korea. Morocco yes, Algeria no.\n\n\n\n1970: Korea. Morocco yes, Algeria no.\n\n\n\n1970: Korea. Morocco yes, Algeria no.\n\n\n\n1971: Puerto rico. Morocco yes, Algeria no.\n\n\n\n1971: Korea. Morocco yes, Algeria no.\n\n\n\n1971: China representation. Morocco yes, Algeria no.\n\n\n\n1971: Undp, increase in gov. council. Morocco no, Algeria yes.\n\n\n\n1971: Disarmament, nuclear testing. Morocco yes, Algeria no.\n\n\n\n1971: Human environment. Morocco no, Algeria yes.\n\n\n\n1971: Sea bed. Morocco yes, Algeria no.\n\n\n\n1972: Korea. Morocco yes, Algeria no.\n\n\n\n1972: Budget estimates, 1973. Morocco yes, Algeria no.\n\n\n\n1972: Budget estimates, 1973. Morocco no, Algeria yes.\n\n\n\n1972: Scale of assessments. Morocco yes, Algeria no.\n\n\n\n1972: Poverty, unemployment. Morocco no, Algeria yes.\n\n\n\n1972: Sea bed. Morocco yes, Algeria no.\n\n\n\n1972: Unctad, trade agreements. Morocco no, Algeria yes.\n\n\n\n1973: Program budget, 1974-1975. Morocco yes, Algeria no.\n\n\n\n1973: Program budget, 1974-1975. Morocco yes, Algeria no.\n\n\n\n1974: Religious intolerance. Morocco no, Algeria yes.\n\n\n\n1974: Cambodia representation. Morocco yes, Algeria no.\n\n\n\n1974: Cambodia representation. Morocco yes, Algeria no.\n\n\n\n1974: Korea. Morocco yes, Algeria no.\n\n\n\n1975: Korea. Morocco yes, Algeria no.\n\n\n\n1975: Belize, self-determination. Morocco no, Algeria yes.\n\n\n\n1975: Saharan populations. Morocco yes, Algeria no.\n\n\n\n1976: East timor, self-determination. Morocco no, Algeria yes.\n\n\n\n1977: East timor, self-determination. Morocco no, Algeria yes.\n\n\n\n1978: Cyprus, missing persons. Morocco no, Algeria yes.\n\n\n\n1978: Western sahara. Morocco no, Algeria yes.\n\n\n\n1978: Western sahara. Morocco yes, Algeria no.\n\n\n\n1978: East timor, self-determination. Morocco no, Algeria yes.\n\n\n\n1979: Credentials committee, report. Morocco yes, Algeria no.\n\n\n\n1979: Western sahara. Morocco no, Algeria yes.\n\n\n\n1979: Self-determination. Morocco no, Algeria yes.\n\n\n\n1980: Madagascar, disputed islands. Morocco no, Algeria yes.\n\n\n\n1980: Human rights, el salvador. Morocco no, Algeria yes.\n\n\n\n1981: El salvador, internal intervention. Morocco no, Algeria yes.\n\n\n\n1981: Human rights, chile. Morocco no, Algeria yes.\n\n\n\n1981: Western sahara, negotiations. Morocco no, Algeria yes.\n\n\n\n1982: Human rights, chile. Morocco no, Algeria yes.\n\n\n\n1982: Human rights, guatemala. Morocco no, Algeria yes.\n\n\n\n1982: Human rights, el salvador. Morocco no, Algeria yes.\n\n\n\n1982: Human rights, purpose of. Morocco yes, Algeria no.\n\n\n\n1982: Western sahara, self-determination. Morocco no, Algeria yes.\n\n\n\n1982: East timor, self-determination. Morocco no, Algeria yes.\n\n\n\n1983: Human rights, guatemala. Morocco no, Algeria yes.\n\n\n\n1983: Human rights, chile. Morocco no, Algeria yes.\n\n\n\n1984: Human rights, el salvador. Morocco no, Algeria yes.\n\n\n\n1984: Human rights, guatemala. Morocco no, Algeria yes.\n\n\n\n1984: Human rights, chile. Morocco no, Algeria yes.\n\n\n\n1985: Human rights, guatemala. Morocco no, Algeria yes.\n\n\n\n1985: Human rights, chile. Morocco no, Algeria yes.\n\n\n\n1985: Western sahara. Morocco no, Algeria yes.\n\n\n\n1986: Human rights, afghanistan. Morocco yes, Algeria no.\n\n\n\n1986: Self-determination, implementation. Morocco no, Algeria yes.\n\n\n\n1987: Human rights, afghanistan. Morocco yes, Algeria no.\n\n\n\n1989: Human rights, chile. Morocco no, Algeria yes.\n\n\n\n1998: Human rights, iran. Morocco no, Algeria yes.\n\n\n\n2006: Situation of human rights in the democratic people's republi. Morocco yes, Algeria no.\n\n\n\n2006: Situation on human rights in myanmar: resolution. Morocco yes, Algeria no.\n\n\n\n2006: The president: i give the floor to the representative of myanmar. mr. swe (myanmar): i would like to thank the representative of t. Morocco yes, Algeria no.\n\n\n\n2007: Human rights, reports, democratic people's republic of korea. Morocco yes, Algeria no.\n\n\n\n2007: Human rights, myanmar, reports. Morocco yes, Algeria no.\n\n\n\n2008: Human rights, reports. Morocco yes, Algeria no.\n\n\n\n2008: Human rights, reports. Morocco yes, Algeria no.\n\n\n\n2009: Human rights, reports, democratic people's republic of korea. Morocco yes, Algeria no.\n\n\n\n2009: Human rights, reports, myanmar. Morocco yes, Algeria no.\n\n\n\n2010: Human rights, democratic people's republic of korea. Morocco yes, Algeria no.\n\n\n\n2011: Human rights--reports. Morocco yes, Algeria no.\n\n\n\n2015: Situation of human rights in the democratic people's republic of korea. Morocco yes, Algeria no.\n\n\n\n2015: Implementation of the declaration on the granting of independence to colonial countries and peoples. Morocco no, Algeria yes.\n\n\n\n2015: Situation of human rights in the syrian arab republic. Morocco yes, Algeria no.\n\n\n\n2016: Implementation of the declaration on the granting of independence to colonial countries and peoples. Morocco no, Algeria yes.\n\n\n\n2016: Situation of human rights in the syrian arab republic. Morocco yes, Algeria no.\n\n\n\n2017: Question of guam. Morocco no, Algeria yes.\n\n\n\n2017: Implementation of the declaration on the granting of independence to colonial countries and peoples. Morocco no, Algeria yes.\n\n\n\n2017: Situation of human rights in the syrian arab republic. Morocco yes, Algeria no.\n\n\n\n2018: Implementation of the declaration on the granting of independence to colonial countries and peoples. Morocco no, Algeria yes.\n\n\n\n2018: Situation of human rights in the syrian arab republic. Morocco yes, Algeria no.\n\n\n\n2019: Situation of human rights in the syrian arab republic. Morocco yes, Algeria no.\n\n196219701980199020002010\n\n\nEach square is a UN General Assembly vote in which both Morocco and Algeria took part, 5,086 in all. In the 88 red ones, one voted yes and the other voted no. Two capitals, one chamber"
+  },
+  {
+    "objectID": "journal.html",
+    "href": "journal.html",
+    "title": "Journal",
+    "section": "",
+    "text": "Why my website is a deskThe first entry of this journal is about making the place where you are reading it.22 December 2026\n\n\nNo matching items"
+  },
+  {
+    "objectID": "journal.html#in-short",
+    "href": "journal.html#in-short",
+    "title": "Journal",
+    "section": "In short",
+    "text": "In short\n\n\n\nDecember 2026What Spain's Sahara concession bought at CeutaThe Middle East and North Africa flagship of Third Institute, Edition 02.\n\nResearcher of the SemesterMiddle East and Africa, Vanguard Think Tank.\n\nMorocco and Algeria after MINURSORisk note for 2027.\n\nMorocco's Atlantic offer ends on a road JNIM controlsRise to Peace.\n\nNovember 2026Over the Union's HeadOnero Institute.\n\nOctober 2026Eckles Prize for First Year Research, third placeThe George Washington University.\n\nSeptember 2026Associate Editor, The GlobeGW's undergraduate journal of international affairs.\n\nResearcher, Rise to Peace\n\nAugust 2026Research Analyst, Vanguard Think Tank\n\nJuly 2026Student representative, Elliott School DEI Council\n\nJune 2026Moroccan Ministry of Foreign AffairsIntern in the African Union directorate in June, then in the European Affairs directorate in July.\n\nTechnology Policy Intern, Demistef.AI\n\nMay 2026Co-Director of the Africa Program, Onero Institute\n\nMarch 2026Researcher, Mozaic DMV\n\nOctober 2025Program Fellow, Onero Institute\n\nAugust 2025First semester at The George Washington University\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/making-this-desk/index.html",
+    "href": "posts/making-this-desk/index.html",
+    "title": "Why my website is a desk",
+    "section": "",
+    "text": "The first version of this website was a list. It had my articles, my projects and a photo of me in a suit. Nothing was wrong with it, and it could have belonged to anyone.\nSo I asked for something that feels like me. I have a black desk at home, and that became the plan. The books are my library, the laptop is where the data lives, and the notebook is this journal. There is mint tea, because a Moroccan desk needs mint tea. The desk has scratches, and one of them is worth a closer look."
+  },
+  {
+    "objectID": "posts/making-this-desk/index.html#what-is-on-the-wall",
+    "href": "posts/making-this-desk/index.html#what-is-on-the-wall",
+    "title": "Why my website is a desk",
+    "section": "What is on the wall",
+    "text": "What is on the wall\nThere are the flags of Morocco, the United States and Washington, DC. There is a pennant for GW, where I study, and one for NTU in Singapore, where I spend the spring of 2027. The window shows the city I am in, and it gets dark when the city does. It follows me when I travel, so it may be Casablanca when you read this, or Meknes, where my mother is from.\nThe radio knows the time too. It plays Fairuz in the morning and Umm Kulthum at night. The afternoons change with the day, from Nass El Ghiwane and Warda to French chanson and, on Saturdays, Europop. I will not take questions about Saturdays."
+  },
+  {
+    "objectID": "posts/making-this-desk/index.html#what-i-learned",
+    "href": "posts/making-this-desk/index.html#what-i-learned",
+    "title": "Why my website is a desk",
+    "section": "What I learned",
+    "text": "What I learned\nI had help with the code, and the hard part was somewhere else. I had to say what I wanted, look at the result, and say why it was not me yet. That took more versions than I would like to admit.\nI also learned that a portfolio can be correct and still say nothing. My data work says what I can do. I wanted the rest of the room to say who is doing it."
+  },
+  {
+    "objectID": "posts/making-this-desk/index.html#what-comes-next",
+    "href": "posts/making-this-desk/index.html#what-comes-next",
+    "title": "Why my website is a desk",
+    "section": "What comes next",
+    "text": "What comes next\nI will write here about Singapore: the first week, the classes and the food. The reviews of the books on the shelf have already started, with Orientalism, The Prophet and Border and Rule."
+  },
+  {
+    "objectID": "posts/same-vote/index.html",
+    "href": "posts/same-vote/index.html",
+    "title": "Morocco and Algeria usually vote the same way at the UN",
+    "section": "",
+    "text": "Morocco and Algeria have no embassies in each other's capitals, and their land border has been closed since 1994. In the UN General Assembly, they cast the same ballot on 95.5 percent of the votes since 2000.\nI compared the 5,086 votes between 1962 and 2020 in which both countries took part. One voted yes and the other no only 88 times, and 23 of those votes came after 1990. The recent ones are about two subjects: the yearly resolution on decolonization, which covers Western Sahara and which Morocco has voted against every year since 2015, and human rights in Syria.\nThe split shows when the United States says that a vote is important. On those votes, Morocco agrees with Washington 10.9 points more often than Algeria does. Algeria is 12 points closer to Russia and 11.5 points closer to China. Over all votes, the same gaps are between 1.5 and 3.3 points.\n\n\n\nAgreement with each capital on the votes that Washington calls important, 2000 to 2019.\n\n\nSo the voting record of two rivals can look like that of two allies. The rivalry is in a small number of votes, and an average over the whole agenda hides it.\nThe full paper is Two capitals, one chamber, with the data and the code."
+  },
+  {
+    "objectID": "posts/zelda/index.html",
+    "href": "posts/zelda/index.html",
+    "title": "Does Zelda sell the console? My midterm, one term later",
+    "section": "",
+    "text": "For my data visualization midterm I could choose any subject, and most of my work is about Morocco, the African Union and the United Nations. I chose Zelda.\nThe question was simple. Nintendo launched two consoles with a Zelda game, the Wii in 2006 and the Switch in 2017, so does Zelda sell the console? I put together 16,692 video game titles, Nintendo's own figures and the review scores of the series."
+  },
+  {
+    "objectID": "posts/zelda/index.html#what-i-found",
+    "href": "posts/zelda/index.html#what-i-found",
+    "title": "Does Zelda sell the console? My midterm, one term later",
+    "section": "What I found",
+    "text": "What I found\nThe median Zelda game sold 2.9 million copies, against 160,000 for a game from another publisher. Per 100 consoles sold, the Switch leads with 46 Zelda copies, the Nintendo 64 has 33 and the GameCube has 32. The DS sold 154 million units and is last, with 5. Zelda does best on consoles with a smaller and more loyal audience."
+  },
+  {
+    "objectID": "posts/zelda/index.html#the-chart-that-was-wrong",
+    "href": "posts/zelda/index.html#the-chart-that-was-wrong",
+    "title": "Does Zelda sell the console? My midterm, one term later",
+    "section": "The chart that was wrong",
+    "text": "The chart that was wrong\nMy first version added up sales by platform, with rainbow colors and a cut axis. It made the Switch look dominant and the Wii U look irrelevant. That chart mostly showed how many people own a Switch. Dividing by consoles sold moved the Wii U from last to fourth. I kept the bad draft in the notebook on purpose, because it is the best lesson in it."
+  },
+  {
+    "objectID": "posts/zelda/index.html#how-i-drew-it",
+    "href": "posts/zelda/index.html#how-i-drew-it",
+    "title": "Does Zelda sell the console? My midterm, one term later",
+    "section": "How I drew it",
+    "text": "How I drew it\nI drew the review scores as heart containers, ten hearts per game, filled in quarters like the health bar. I gave gold to Zelda in every chart so that a reader learns the color once.\nThe cleaning took care. There were 2,425 user scores saved as the text \"tbd\", Link's Awakening was dated a year early, and a Wii U remake was filed under the GameCube title, which broke my first join."
+  },
+  {
+    "objectID": "posts/zelda/index.html#what-i-would-improve",
+    "href": "posts/zelda/index.html#what-i-would-improve",
+    "title": "Does Zelda sell the console? My midterm, one term later",
     "section": "What I would improve",
-    "text": "What I would improve\nThe census asks people where they lived before. If the Haut-Commissariat au Plan publishes that answer by province, I could draw real arrows between Casablanca and its suburbs, and I would no longer have to guess. I would also like unemployment by province, which would give me 75 points in place of 12.\nThe maps, the code and the sources are in Where did the new Moroccans go?"
+    "text": "What I would improve\nThe hardest part was deciding which numbers to trust. The open sales file has thousands of games, but it is made of estimates, stops in 2016 and leaves out digital copies. For The Wind Waker HD it says 1.79 million and Nintendo says 2.37 million. I would replace the estimates with Nintendo's numbers wherever they exist, and I would add the Switch 2 editions once Nintendo publishes them.\nThe charts and the code are in the notebook."
   }
 ]

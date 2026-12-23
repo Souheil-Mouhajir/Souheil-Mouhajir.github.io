@@ -1,47 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://souheil-mouhajir.github.io/posts/zelda/index.html</loc>
-    <lastmod>2026-12-22T18:12:44.194Z</lastmod>
+    <loc>https://souheil-mouhajir.github.io/rss.html</loc>
+    <lastmod>2026-12-23T02:24:18.723Z</lastmod>
   </url>
   <url>
-    <loc>https://souheil-mouhajir.github.io/posts/same-vote/index.html</loc>
-    <lastmod>2026-12-22T04:15:31.959Z</lastmod>
-  </url>
-  <url>
-    <loc>https://souheil-mouhajir.github.io/posts/making-this-desk/index.html</loc>
+    <loc>https://souheil-mouhajir.github.io/posts/where-morocco-grew/index.html</loc>
     <lastmod>2026-12-22T18:12:44.195Z</lastmod>
-  </url>
-  <url>
-    <loc>https://souheil-mouhajir.github.io/journal.html</loc>
-    <lastmod>2026-12-22T06:35:02.957Z</lastmod>
-  </url>
-  <url>
-    <loc>https://souheil-mouhajir.github.io/data.html</loc>
-    <lastmod>2026-12-22T06:36:04.806Z</lastmod>
-  </url>
-  <url>
-    <loc>https://souheil-mouhajir.github.io/about.html</loc>
-    <lastmod>2026-12-22T04:13:30.709Z</lastmod>
-  </url>
-  <url>
-    <loc>https://souheil-mouhajir.github.io/credits.html</loc>
-    <lastmod>2026-12-22T07:19:07.967Z</lastmod>
-  </url>
-  <url>
-    <loc>https://souheil-mouhajir.github.io/index.html</loc>
-    <lastmod>2026-12-22T07:19:07.966Z</lastmod>
-  </url>
-  <url>
-    <loc>https://souheil-mouhajir.github.io/library.html</loc>
-    <lastmod>2026-12-22T07:19:07.965Z</lastmod>
   </url>
   <url>
     <loc>https://souheil-mouhajir.github.io/posts/remittances/index.html</loc>
     <lastmod>2026-12-22T04:14:04.602Z</lastmod>
   </url>
   <url>
-    <loc>https://souheil-mouhajir.github.io/posts/where-morocco-grew/index.html</loc>
+    <loc>https://souheil-mouhajir.github.io/library.html</loc>
+    <lastmod>2026-12-22T07:19:07.965Z</lastmod>
+  </url>
+  <url>
+    <loc>https://souheil-mouhajir.github.io/index.html</loc>
+    <lastmod>2026-12-22T07:19:07.966Z</lastmod>
+  </url>
+  <url>
+    <loc>https://souheil-mouhajir.github.io/credits.html</loc>
+    <lastmod>2026-12-22T07:19:07.967Z</lastmod>
+  </url>
+  <url>
+    <loc>https://souheil-mouhajir.github.io/about.html</loc>
+    <lastmod>2026-12-22T04:13:30.709Z</lastmod>
+  </url>
+  <url>
+    <loc>https://souheil-mouhajir.github.io/data.html</loc>
+    <lastmod>2026-12-22T06:36:04.806Z</lastmod>
+  </url>
+  <url>
+    <loc>https://souheil-mouhajir.github.io/journal.html</loc>
+    <lastmod>2026-12-22T06:35:02.957Z</lastmod>
+  </url>
+  <url>
+    <loc>https://souheil-mouhajir.github.io/posts/making-this-desk/index.html</loc>
     <lastmod>2026-12-22T18:12:44.195Z</lastmod>
+  </url>
+  <url>
+    <loc>https://souheil-mouhajir.github.io/posts/same-vote/index.html</loc>
+    <lastmod>2026-12-22T04:15:31.959Z</lastmod>
+  </url>
+  <url>
+    <loc>https://souheil-mouhajir.github.io/posts/zelda/index.html</loc>
+    <lastmod>2026-12-22T18:12:44.194Z</lastmod>
   </url>
 </urlset>
