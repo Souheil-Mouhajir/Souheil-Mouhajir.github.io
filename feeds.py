@@ -1,4 +1,4 @@
-"""Runs after quarto render. Gives each entry of the RSS feeds its own link."""
+"""Runs after quarto render. Gives each entry of the RSS feeds its own link, and the feeds a style."""
 import re
 from html import escape, unescape
 from pathlib import Path
@@ -32,5 +32,8 @@ def fix(match):
 for name in ["docs/journal.xml", "docs/library.xml"]:
     feed = Path(name)
     if feed.exists():
-        feed.write_text(re.sub(r"<item>.*?</item>\n?", fix, feed.read_text(encoding="utf-8"), flags=re.S), encoding="utf-8")
+        text = re.sub(r"<item>.*?</item>\n?", fix, feed.read_text(encoding="utf-8"), flags=re.S)
+        if "feed.css" not in text:
+            text = text.replace("?>", '?>\n<?xml-stylesheet type="text/css" href="feed.css"?>', 1)
+        feed.write_text(text, encoding="utf-8")
 Path("docs/.nojekyll").touch()

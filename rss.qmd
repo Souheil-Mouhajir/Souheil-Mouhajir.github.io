@@ -9,4 +9,4 @@ To follow this site, copy this address into an app such as Feedly, Inoreader or 
 
 `https://souheil-mouhajir.github.io/journal.xml`
 
-The [feed itself](https://souheil-mouhajir.github.io/journal.xml) is a file for these apps, so a browser shows it as code.
+The latest entries are also in the [journal](journal.qmd) and the [library](library.qmd).
