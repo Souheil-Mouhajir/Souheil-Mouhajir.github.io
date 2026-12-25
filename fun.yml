@@ -1,3 +1,10 @@
+- title: "A map of movement"
+  description: "Pick any country and see where its people live, or who lives there. 9,345 routes on a globe that turns, 1990 to 2024."
+  date: 2026-12-25
+  path: https://souheil-mouhajir.github.io/moroccans-abroad/world.html
+  image: images/map-of-movement.png
+  source: UN
+  skills: [Python, GIS, Maps, Regression, Interactive charts]
 - title: "Moroccans abroad"
   description: "Spain now has more Moroccans than France. An interactive map of 59 countries, 1990 to 2024, and a model of what explains it."
   date: 2026-12-25

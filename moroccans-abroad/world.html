@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A map of movement, 1990 to 2024 | Souheil Mouhajir</title>
+<meta name="description" content="Pick any country and see where its people live, or where its residents were born. 9,345 routes, 1990 to 2024.">
+<meta property="og:title" content="A map of movement, 1990 to 2024">
+<meta property="og:description" content="Pick any country and see where its people live, or where its residents were born.">
+<meta property="og:image" content="https://souheil-mouhajir.github.io/moroccans-abroad/figures/world-card.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="https://souheil-mouhajir.github.io/data.html">Souheil Mouhajir</a>
+  <nav><a href="index.html">Morocco</a> <a href="https://github.com/Souheil-Mouhajir/souheil-mouhajir.github.io/tree/main/moroccans-abroad">Code and data</a></nav>
+</header>
+<main>
+<h1>Where everyone went</h1>
+<p class="lead">In 2024, 304 million people live outside the country they come from. That is twice as many as in 1990. Pick a country to see where its people live, or who lives there.</p>
+
+<section aria-label="World map of movement">
+  <div class="controls">
+    <label>Country <select id="country"></select></label>
+    <label>Show <select id="way"><option value="out">people from there</option><option value="in">people living there</option></select></label>
+    <label>View <select id="view"><option value="flat">flat map</option><option value="globe">globe</option><option value="true">true distances</option></select></label>
+    <button id="play" type="button">Play</button>
+    <label class="year"><output id="year">2024</output><input id="slider" type="range" min="0" max="7" step="1" value="7" aria-label="Year"></label>
+  </div>
+  <div class="split wide">
+    <div class="stage"><canvas id="world" role="img" aria-label="World map with lines and circles for the chosen country"></canvas><div id="tip" hidden></div></div>
+    <aside id="card" aria-live="polite"></aside>
+  </div>
+  <p class="note" id="help"></p>
+</section>
+
+<section>
+  <h2>The largest routes changed</h2>
+  <p>In 1990 the largest route was from Russia to Ukraine. In 2024 it is from Mexico to the United States, by far. The routes from Syria to Türkiye and from Venezuela to Colombia hardly existed in 1990.</p>
+  <div id="routes" class="pairs"></div>
+  <p class="note"><span class="key old"></span> 1990 <span class="key new"></span> 2024. Press a route to see it on the map.</p>
+</section>
+
+<section>
+  <h2>Spain went from 0.8 to 8.9 million</h2>
+  <p>These are the 15 places with the most people from other countries in 2024. Russia, Ukraine and India have fewer than in 1990. All the others have more.</p>
+  <div id="hosts" class="pairs"></div>
+  <p class="note"><span class="key old"></span> 1990 <span class="key new"></span> 2024</p>
+</section>
+
+<section>
+  <h2>Mexicans went to one country, the French went everywhere</h2>
+  <p>For each country with more than one million people abroad, this is the share who live in the main destination. Morocco is near the middle, with 30 percent in Spain. Algeria is close to the far end, with 79 percent in France.</p>
+  <svg id="spread" class="chart short" role="img" aria-label="Share of each country's people abroad who live in the main destination"></svg>
+  <p class="note">Each dot is a country of origin in 2024. The scale is the percent living in the main destination.</p>
+</section>
+
+<section>
+  <h2>People move past their neighbours more often</h2>
+  <p>In 1990, 51.5 percent of migrants lived in a country that touches their own. In 2024 it is 36.6 percent. Half of them lived within 1,622 km of home in 1990, and within 2,244 km in 2024.</p>
+  <svg id="neighbours" class="chart short" role="img" aria-label="Share of migrants who live in a neighbouring country, 1990 to 2024"></svg>
+</section>
+
+<section>
+  <h2>Distance still matters, and slightly more than before</h2>
+  <p>This model compares 9,042 routes in 2024. It gives each country of origin and each country of residence its own level, so only the link between the two is tested. A route that is 10 percent longer has about 11 percent fewer people. A shared border goes with three times as many people. A shared official language goes with 3.4 times as many.</p>
+  <p>The effect of distance went from -1.04 in 1990 to -1.17 in 2024. This does not contradict the chart above. Migrants now go farther on average, but when a country's people choose among destinations, the near ones still get more of them.</p>
+  <svg id="distance" class="chart short" role="img" aria-label="Effect of distance on world migration for each year"></svg>
+  <p class="note">Effect of distance on the number of people, with the 95 percent range. A second method that gives more weight to large routes finds a smaller effect, from -0.66 to -0.74, that moves in the same direction.</p>
+</section>
+
+<section class="door">
+  <h2><a href="index.html">Next: the Moroccan chapter</a></h2>
+  <p>It covers how Spain passed France, how Moroccans differ from Algerians and Tunisians, and where most of those who left are women.</p>
+</section>
+
+<section class="limits">
+  <h2>What these numbers leave out</h2>
+  <p>The figures count people living in a country, not trips made each year. For most countries they count people born abroad, and for some they count foreign citizens.</p>
+  <p>Some people never moved, but a border did. Many of the Russians counted in Ukraine and some of the Bangladeshis counted in India fall in this group, because the Soviet Union and British India split into new countries.</p>
+  <p>The routes cover 93 percent of the world's migrants in 2024. Several countries group small communities under "others", so a missing route does not mean that nobody is there. The United States, the United Kingdom and Algeria give no figure for Moroccans, for example.</p>
+  <p>Some values are UN estimates, 2024 above all. Distances run between capitals, which is rough for large countries. The model shows links, not causes.</p>
+  <p>Names are shortened from the UN list, and the list has territories as well as countries. The map follows the Natural Earth version with Morocco's official borders. The UN lists Western Sahara as a separate territory, so it has its own entry in the menu.</p>
+  <h2>Sources</h2>
+  <p><a href="https://www.un.org/development/desa/pd/content/international-migrant-stock">United Nations, International Migrant Stock 2024</a>. <a href="https://www.naturalearthdata.com/">Natural Earth, borders and capitals</a>. <a href="https://cldr.unicode.org/">Unicode CLDR, official languages</a>. The map is drawn with d3-geo. The results were computed in Python, and the same models are written for Stata in <a href="world.do">world.do</a>.</p>
+</section>
+</main>
+<script src="lib/d3-array.min.js"></script>
+<script src="lib/d3-geo.min.js"></script>
+<script src="world.js"></script>
+</body>
+</html>
