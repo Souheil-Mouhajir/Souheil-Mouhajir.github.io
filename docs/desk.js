@@ -113,6 +113,26 @@
   music.addEventListener("click", function () { get("radio").hidden ? on() : off(); });
   get("stop").addEventListener("click", off);
 
+  // the letter shows the email address, for people without an email app too
+  var letter = get("letter");
+  var post = get("post");
+  function open(yes) {
+    if (yes) off();
+    post.hidden = !yes;
+    letter.setAttribute("aria-expanded", yes);
+    get("copy").textContent = "Copy the address";
+  }
+  letter.addEventListener("click", function () { open(post.hidden); });
+  music.addEventListener("click", function () { open(false); });
+  get("fold").addEventListener("click", function () { open(false); letter.focus(); });
+  get("copy").addEventListener("click", function () {
+    navigator.clipboard.writeText("souheil.mouhajir@gwmail.gwu.edu").then(function () {
+      get("copy").textContent = "Copied";
+    }, function () {
+      get("copy").textContent = "Copy did not work";
+    });
+  });
+
   // the scratch opens the window on another home, and a second click closes it
   var before = [photo.src, city.textContent];
   var other = before[1] === "Casablanca" ? ["images/cities/meknes.jpg", "Meknes"] : ["images/cities/casablanca.jpg", "Casablanca"];

@@ -49,8 +49,10 @@ listing:
 <a class="thing notebook" href="journal.html"><img src="images/desk/notebook.webp" alt=""><span class="label">Journal</span></a>
 <a class="thing tea" href="https://www.youtube.com/watch?v=6Fk04CSbE6w" target="_blank" rel="noopener"><img src="images/desk/tea.webp" alt=""><span class="label">Mint tea</span></a>
 <a class="thing cv" href="cv/Souheil_Mouhajir_CV.pdf"><img src="images/desk/clipboard.webp" alt=""><span class="label">CV</span></a>
+<button class="thing letter" id="letter" aria-expanded="false" aria-controls="post"><img src="images/desk/letter.webp" alt=""><span class="label">Write to me</span></button>
 <button class="thing scratch" id="scratch" aria-label="A scratch on the desk"><img src="images/desk/scratch.webp" alt=""></button>
 </div>
+<div class="radio" id="post" hidden><p>My address is</p><p class="address"><a href="mailto:souheil.mouhajir@gwmail.gwu.edu">souheil.mouhajir@gwmail.gwu.edu</a></p><p><button id="copy">Copy the address</button> <button id="fold">Close</button></p></div>
 <div class="radio" id="radio" hidden><p id="playing"></p><div id="player"></div><p><a id="watch" href="https://www.youtube.com">Open on YouTube</a> <button id="stop">Turn off</button></p></div>
 ```
 

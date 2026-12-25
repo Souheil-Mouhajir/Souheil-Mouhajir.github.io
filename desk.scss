@@ -65,6 +65,8 @@ body.home { padding-top: 0 !important; }
 .music { --x: 16; --y: 17; --w: 7.6; }
 .frame { --x: 36; --y: 15.5; --w: 9; }
 .notebook { --x: -29; --y: 5.2; --w: 12.5; }
+.letter { --x: 24.6; --y: 16.4; --w: 9.4; }
+.radio .address { font-size: 1.05rem; }
 .tea { --x: 15.5; --y: 4.6; --w: 12; z-index: 2; }
 .cv { --x: 35.5; --y: 28.4; --w: 8.6; }
 .cv .label { color: #191919; }
@@ -218,6 +220,7 @@ body.home.dark .navbar .nav-link, .dark .scene .intro, .dark .library .label, .d
   .library .label { margin: 0 0 10px; }
   .thing.laptop { order: -2; }
   .thing.notebook { order: -1; }
+  .thing.letter img { height: 20vw; }
   .thing.notebook img { height: 20vw; }
   .night { display: none; }
   .dark .scene { background-color: #5b6176; background-blend-mode: multiply; }
