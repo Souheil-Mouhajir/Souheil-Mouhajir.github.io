@@ -1,7 +1,7 @@
 project:
   type: website
   output-dir: docs
-  resources: [cv/*.pdf, images, desk.js, shelf.js, feed.css, skills.js]
+  resources: [cv/*.pdf, images, desk.js, shelf.js, feed.css, skills.js, moroccans-abroad]
   render: ["*.qmd", "posts/**/*.qmd"]
   post-render: python3 feeds.py
 website:

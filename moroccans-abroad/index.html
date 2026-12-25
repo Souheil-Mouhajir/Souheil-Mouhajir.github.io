@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moroccans abroad, 1990 to 2024 | Souheil Mouhajir</title>
+<meta name="description" content="A map of the countries where Moroccans live, from 1990 to 2024, and a model of why.">
+<meta property="og:title" content="Moroccans abroad, 1990 to 2024">
+<meta property="og:description" content="Spain now has more people from Morocco than France. A map of 59 countries over 34 years.">
+<meta property="og:image" content="https://souheil-mouhajir.github.io/moroccans-abroad/figures/card.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="https://souheil-mouhajir.github.io/data.html">Souheil Mouhajir</a>
+  <a href="https://github.com/Souheil-Mouhajir/souheil-mouhajir.github.io/tree/main/moroccans-abroad">Code and data</a>
+</header>
+<main>
+<h1>Spain now has more Moroccans than France</h1>
+<p class="lead">In 1990, 648,162 people from Morocco lived in France and 99,697 lived in Spain. In 2024 the United Nations counts 1,066,129 in France and 1,088,408 in Spain.</p>
+
+<section id="map-section" aria-label="Map of Moroccans abroad">
+  <div class="controls">
+    <button id="play" type="button">Play</button>
+    <label class="year"><output id="year">2024</output><input id="slider" type="range" min="0" max="7" step="1" value="7" aria-label="Year"></label>
+    <label>Show <select id="who"><option value="all">everyone</option><option value="men">men</option><option value="women">women</option></select></label>
+    <label>View <select id="view"><option value="near">Europe</option><option value="middle">Canada to the Gulf</option><option value="world">the world</option></select></label>
+    <label>Country <select id="country"></select></label>
+  </div>
+  <div class="split">
+    <svg id="map" role="img" aria-label="Map centred on Rabat with a circle for each country where Moroccans live"></svg>
+    <aside id="card" aria-live="polite"></aside>
+  </div>
+  <p class="note">The map is centred on Rabat, so every line has its true length and direction. The area of a circle follows the number of people. Circles sit on capitals.</p>
+</section>
+
+<section>
+  <h2>Spain passed France between 2020 and 2024</h2>
+  <p>The number in Spain grew fastest from 2000 to 2010, fell slightly by 2015 and then rose by about 352,000 in nine years. Italy followed the same path at a smaller size. France grew steadily through the whole period.</p>
+  <svg id="lines" class="chart" role="img" aria-label="Line chart of Moroccans in seven countries, 1990 to 2024"></svg>
+</section>
+
+<section>
+  <h2>Algerians went to one country, Moroccans went to many</h2>
+  <p>In 2024, France has 79 percent of Algerians abroad and 62 percent of Tunisians abroad. It has 29 percent of Moroccans abroad. Each map is centred on the capital of the country of origin, and France is in red.</p>
+  <div class="three">
+    <figure><img src="figures/morocco.png" alt="Map of Moroccans abroad in 2024" loading="lazy"><figcaption><b>Moroccans</b> 3,627,829 abroad, 29 percent in France</figcaption></figure>
+    <figure><img src="figures/algeria.png" alt="Map of Algerians abroad in 2024" loading="lazy"><figcaption><b>Algerians</b> 1,780,399 abroad, 79 percent in France</figcaption></figure>
+    <figure><img src="figures/tunisia.png" alt="Map of Tunisians abroad in 2024" loading="lazy"><figcaption><b>Tunisians</b> 715,249 abroad, 62 percent in France</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2>Women are 78 percent of Moroccans in Türkiye and 42 percent in Spain</h2>
+  <p>Across all countries, women went from 45 percent of Moroccans abroad in 1990 to 48 percent in 2024. The average hides wide gaps between countries.</p>
+  <div id="women"></div>
+  <p class="note">Share of women among Moroccans in each country, 2024. The chart has every country with more than 5,000 Moroccans.</p>
+</section>
+
+<section>
+  <h2>Four things explain 62 percent of the pattern</h2>
+  <p>A gravity model treats countries like planets: large and close ones attract more people. This one uses distance from Rabat, population, income per person, and whether French or Arabic is an official language. In 2024 it covers 55 countries. When the other three are equal, a country 10 percent farther away has about 18 percent fewer Moroccans, and a country 10 percent richer has about 19 percent more.</p>
+  <svg id="fit" class="chart" role="img" aria-label="Moroccans counted in each country against the number the model expects"></svg>
+  <p class="note">Each dot is a country in 2024. Above the line, there are more Moroccans than the model expects. Both scales multiply by ten at each step.</p>
+  <p>Israel is the farthest above the line: 190,607 people against 1,117 expected. Jewish migration from Morocco, most of it between 1948 and the 1960s, is not something distance or income can explain. The Netherlands, Italy and Mali are also far above. Portugal and Egypt are far below.</p>
+</section>
+
+<section>
+  <h2>Distance has not stopped mattering</h2>
+  <p>Cheaper flights and phones could have made distance less important. The model shows no sign of it. The effect of distance was -1.35 in 1990 and is -2.08 in 2024. The ranges overlap, so the safe reading is that distance matters at least as much as before.</p>
+  <svg id="distance" class="chart short" role="img" aria-label="Effect of distance in each year from 1990 to 2024"></svg>
+  <p class="note">Effect of distance on the number of Moroccans, with the 95 percent range. Lower means that distance reduces the number more.</p>
+</section>
+
+<section class="limits">
+  <h2>What these numbers leave out</h2>
+  <p>The figures count people living in each country. They do not count trips made each year, and people who moved and came back are absent.</p>
+  <p>The UN gives no separate figure for Moroccans in the United States, the United Kingdom or Algeria, so the real total is higher than 3.6 million. The children of migrants are counted only if they were born in Morocco or, in some countries, if they are registered there as Moroccan citizens.</p>
+  <p>Some 2024 values are UN estimates based on earlier years. The gap between Spain and France is about 22,000 people, which is small next to that uncertainty.</p>
+  <p>The model shows links between things. It does not prove what caused each person to move. Countries with no recorded Moroccans are not in it.</p>
+  <p>The maps use the version of Natural Earth that follows Morocco's official borders, including Western Sahara. The UN lists Western Sahara as a separate territory.</p>
+  <h2>Sources</h2>
+  <p><a href="https://www.un.org/development/desa/pd/content/international-migrant-stock">United Nations, International Migrant Stock 2024</a>. <a href="https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD">World Bank, income per person</a> and <a href="https://data.worldbank.org/indicator/SP.POP.TOTL">population</a>. <a href="https://www.naturalearthdata.com/">Natural Earth, borders and capitals</a>. Made with Python. The results above were computed in Python, and the same models are written for Stata in <a href="gravity.do">gravity.do</a>.</p>
+</section>
+</main>
+<script src="page.js"></script>
+</body>
+</html>
