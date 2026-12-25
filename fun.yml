@@ -4,14 +4,14 @@
   path: https://souheil-mouhajir.github.io/moroccans-abroad/world.html
   image: images/map-of-movement.png
   source: UN
-  skills: [Python, GIS, Maps, Regression, Interactive charts]
+  skills: [Python, R, GIS, Maps, Regression, Interactive charts]
 - title: "Moroccans abroad"
   description: "Spain now has more Moroccans than France. An interactive map of 59 countries, 1990 to 2024, and a model of what explains it."
   date: 2026-12-25
   path: https://souheil-mouhajir.github.io/moroccans-abroad/
   image: images/moroccans-abroad.png
   source: UN and World Bank
-  skills: [Python, GIS, Maps, Regression, Interactive charts]
+  skills: [Python, R, GIS, Maps, Regression, Interactive charts]
 - title: "The Maghreb Commitments Database"
   description: "3,177 entries on Morocco's international commitments, coded from the official gazette, 1956 to 2025."
   date: 2026-12-25
