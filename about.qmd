@@ -3,6 +3,10 @@ title: "About"
 page-layout: full
 ---
 
+::: {.languages}
+[Français](about-fr.qmd){lang=fr} [العربية](about-ar.qmd){lang=ar dir=rtl}
+:::
+
 ::::: {.about}
 :::: {.portrait}
 ![](images/souheil.jpg){fig-alt="Souheil Mouhajir speaking at a podium"}

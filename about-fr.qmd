@@ -1,0 +1,48 @@
+---
+title: "À propos"
+page-layout: full
+lang: fr
+---
+
+::: {.languages}
+[English](about.qmd){lang=en} [العربية](about-ar.qmd){lang=ar dir=rtl}
+:::
+
+::::: {.about}
+:::: {.portrait}
+![](images/souheil.jpg){fig-alt="Souheil Mouhajir à une tribune"}
+
+[Télécharger mon CV en anglais (PDF)](cv/Souheil_Mouhajir_CV.pdf){.button}
+::::
+
+:::: {}
+Je suis étudiant à l'Elliott School of International Affairs de la George Washington University, où j'étudie les relations internationales et la science des données, avec une mineure en science politique. Je viens de Casablanca. Au printemps 2027, je serai en échange à la Nanyang Technological University de Singapour.
+
+Mes recherches portent sur la politique étrangère des États d'Afrique du Nord, les institutions de l'Union africaine, la gouvernance des migrations et la diplomatie religieuse. Je travaille en arabe, en français, en anglais et en espagnol.
+
+## Ce que je fais aujourd'hui
+
+| | |
+|:--|:--|
+| Onero Institute | Codirecteur du programme Afrique |
+| Vanguard Think Tank | Analyste, Moyen-Orient et Afrique |
+| Rise to Peace | Chercheur |
+| Mozaic DMV | Chercheur |
+| The Globe, GW | Rédacteur associé |
+| Conseil DEI de l'Elliott School | Représentant des étudiants |
+
+## Auparavant
+
+| | |
+|:--|:--|
+| Demistef.AI | Stagiaire en politiques technologiques, 2026 |
+| Ministère marocain des Affaires étrangères | Stagiaire, affaires européennes et Union africaine, 2026 |
+
+## Distinctions
+
+| | |
+|:--|:--|
+| 2026 | Troisième place, prix Eckles de la recherche de première année, GW |
+| 2026 | Chercheur du semestre, Moyen-Orient et Afrique, Vanguard Think Tank |
+::::
+:::::
