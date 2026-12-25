@@ -1,0 +1,28 @@
+- title: Casablanca
+  from: "2026-12-01"
+  description: The Hassan II Mosque, seen from the sea.
+  image: images/cities/casablanca.jpg
+  timezone: Africa/Casablanca
+  latitude: 33.57
+  longitude: -7.59
+- title: Singapore
+  from: "2027-01-05"
+  description: The skyline of the business district, seen across Marina Bay.
+  image: images/cities/singapore.jpg
+  timezone: Asia/Singapore
+  latitude: 1.29
+  longitude: 103.85
+- title: Casablanca
+  from: "2027-05-08"
+  description: The Hassan II Mosque, seen from the sea.
+  image: images/cities/casablanca.jpg
+  timezone: Africa/Casablanca
+  latitude: 33.57
+  longitude: -7.59
+- title: Washington, DC
+  from: "2027-08-20"
+  description: Pennsylvania Avenue and the Capitol.
+  image: images/cities/washington.jpg
+  timezone: America/New_York
+  latitude: 38.91
+  longitude: -77.04

@@ -2,7 +2,7 @@
 
 This is the source of my personal website. It is built with [Quarto](https://quarto.org).
 
-- `now.yml` has the city in the window, and `cities.yml` has every city with its photograph. The command `python3 move.py Meknes` changes the city.
+- `window.yml` has the cities of the window. Each one appears from its `from` date, and `_photos.md` has the photographers.
 - `working.yml` has the note on the desk, and `_reviews.md` has the book reviews.
 - `photos.yml` has the photographs on the wall.
 - `timeline.yml` has the short updates in the journal.

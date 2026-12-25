@@ -70,9 +70,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-description','listing-image','listing-author','listing-timezone','listing-latitude','listing-longitude',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-from','listing-description','listing-image','listing-timezone','listing-latitude','listing-longitude',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-description","listing-image","listing-author","listing-timezone","listing-latitude","listing-longitude"],
+      searchColumns: ["listing-title","listing-from","listing-description","listing-image","listing-timezone","listing-latitude","listing-longitude"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -222,6 +222,10 @@ window.Quarto = {
 <div id="listing-window" class="quarto-listing quarto-listing-container-custom">
 
 <a class="window" href="journal.html" data-zone="Africa/Casablanca" data-lat="33.57" data-lon="-7.59"><img src="images/cities/casablanca.jpg" alt="The Hassan II Mosque, seen from the sea."><span class="sky"></span><span class="bars"></span><span class="label"><span class="listing-title">Casablanca</span> <span id="clock"></span></span></a>
+<span class="stay" hidden="" data-from="2026-12-01" data-title="Casablanca" data-image="images/cities/casablanca.jpg" data-alt="The Hassan II Mosque, seen from the sea." data-zone="Africa/Casablanca" data-lat="33.57" data-lon="-7.59"></span>
+<span class="stay" hidden="" data-from="2027-01-05" data-title="Singapore" data-image="images/cities/singapore.jpg" data-alt="The skyline of the business district, seen across Marina Bay." data-zone="Asia/Singapore" data-lat="1.29" data-lon="103.85"></span>
+<span class="stay" hidden="" data-from="2027-05-08" data-title="Casablanca" data-image="images/cities/casablanca.jpg" data-alt="The Hassan II Mosque, seen from the sea." data-zone="Africa/Casablanca" data-lat="33.57" data-lon="-7.59"></span>
+<span class="stay" hidden="" data-from="2027-08-20" data-title="Washington, DC" data-image="images/cities/washington.jpg" data-alt="Pennsylvania Avenue and the Capitol." data-zone="America/New_York" data-lat="38.91" data-lon="-77.04"></span>
 
 <div class="listing-no-matching d-none">No matching items</div>
 </div>

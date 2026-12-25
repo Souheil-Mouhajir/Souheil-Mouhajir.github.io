@@ -5,6 +5,18 @@
   var photo = place.querySelector("img");
   var city = place.querySelector(".listing-title");
 
+  // the city of the window: the last one in window.yml whose date has come
+  var today = new URLSearchParams(location.search).get("date") || new Date().toISOString().slice(0, 10);
+  document.querySelectorAll(".stay").forEach(function (stay) {
+    if (stay.dataset.from > today) return;
+    photo.src = stay.dataset.image;
+    photo.alt = stay.dataset.alt;
+    city.textContent = stay.dataset.title;
+    place.dataset.zone = stay.dataset.zone;
+    place.dataset.lat = stay.dataset.lat;
+    place.dataset.lon = stay.dataset.lon;
+  });
+
   // the hour in the city of the window, from 0 to 24
   function hour(date) {
     var asked = new URLSearchParams(location.search).get("hour");

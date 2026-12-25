@@ -1,2 +1,4 @@
 - Casablanca: AJ Alao, Unsplash
 - Meknes: othmane ferrah, Unsplash
+- Singapore: Christian Teo, Unsplash
+- Washington, DC: Vlad Gorshkov, Unsplash

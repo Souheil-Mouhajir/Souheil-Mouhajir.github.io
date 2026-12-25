@@ -6,8 +6,9 @@ include-after-body:
   text: '<script src="desk.js"></script>'
 listing:
   - id: window
-    contents: now.yml
+    contents: window.yml
     template: _templates/window.ejs
+    sort: false
   - id: prints
     contents: photos.yml
     template: _templates/photos.ejs
