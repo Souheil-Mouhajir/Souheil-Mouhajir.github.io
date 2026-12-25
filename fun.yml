@@ -1,0 +1,14 @@
+- title: "The Maghreb Commitments Database"
+  description: "3,177 entries on Morocco's international commitments, coded from the official gazette, 1956 to 2025."
+  date: 2026-12-25
+  path: https://github.com/Souheil-Mouhajir/maghreb-commitments-database
+  image: images/commitments.jpg
+  source: Bulletin officiel
+  skills: [Python, Data cleaning]
+- title: "Two capitals, one chamber"
+  description: "Morocco and Algeria in the United Nations: 5,086 votes and 10,069 speeches, 1962 to 2025."
+  date: 2026-10-10
+  path: https://souheil-mouhajir.github.io/two-capitals-one-chamber/
+  image: images/important-votes.jpg
+  source: UN votes
+  skills: [Python, Statistics, Text analysis]

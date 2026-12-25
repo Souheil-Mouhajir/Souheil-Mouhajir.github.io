@@ -14,4 +14,4 @@ When countries with similar income are compared, the correlation becomes -0.41. 
 
 These numbers describe an association in one year, 2022. They do not prove that remittances save lives. They do show that the raw correlation is the wrong number to quote.
 
-I led the analysis for a team project at GW. The dashboard, [Money sent home](https://souheil-mouhajir.github.io/money-sent-home/), has the 115 economies and the data.
+I led the analysis for the DATS 1001 final project at GW, with Sarah Gonzalez and Brian Lee. We first ran it in R. The dashboard, [Money sent home](https://souheil-mouhajir.github.io/money-sent-home/), has the 115 economies and the data.

@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-caff629106d1045c9e76e5162f0f9bb6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c56191bdd1b15729a5e01f8f44d8d1d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -63,20 +63,42 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-projects .list');
+    const listingTargetEl = window.document.querySelector('#listing-fun .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-title','listing-description','listing-date','listing-image','listing-source',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      valueNames: ['listing-title','listing-description','listing-date','listing-image','listing-source','listing-skills',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
       
-      searchColumns: ["listing-title","listing-description","listing-date","listing-image","listing-source"],
+      searchColumns: ["listing-title","listing-description","listing-date","listing-image","listing-source","listing-skills"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-projects'] = new List('listing-projects', options);
+    window['quarto-listings']['listing-fun'] = new List('listing-fun', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-academic .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-description','listing-date','listing-image','listing-source','listing-course','listing-skills',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-title","listing-description","listing-date","listing-image","listing-source","listing-course","listing-skills"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-academic'] = new List('listing-academic', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -185,45 +207,64 @@ window.Quarto = {
 </header>
 
 
+<div id="skills">
+<p>I work in Python, R and Stata.</p>
+</div>
 <div class="wall">
-<div id="listing-projects" class="quarto-listing quarto-listing-container-custom">
+<section id="for-fun" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="for-fun">For fun</h2>
+<p>Projects I started outside class.</p>
+<div id="listing-fun" class="quarto-listing quarto-listing-container-custom">
 <ul class="tvs list">
 
-<li data-index="0" data-listing-date-sort="1796774400000"><a href="https://souheil-mouhajir.github.io/new-moroccans/"><span class="tv" style="width:100%"><img src="images/tvs/red.webp" alt=""><span class="screen" style="left:6.1%;top:9.1%;width:67.6%;height:81%"><img src="images/new-moroccans.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Where did the new Moroccans go?</span><span class="d">Morocco gained 2.98 million people between 2014 and 2024. In 22 of its 75 provinces, the population fell.</span></span></a></li>
+<li data-index="0" data-listing-date-sort="1798156800000" data-skills="Python|Data cleaning"><a href="https://github.com/Souheil-Mouhajir/maghreb-commitments-database"><span class="tv" style="width:100%"><img src="images/tvs/red.webp" alt=""><span class="screen" style="left:6.1%;top:9.1%;width:67.6%;height:81%"><img src="images/commitments.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">The Maghreb Commitments Database</span><span class="d">3,177 entries on Morocco's international commitments, coded from the official gazette, 1956 to 2025.</span><span class="s">Python, Data cleaning</span></span></a></li>
 
-<li data-index="1" data-listing-date-sort="1791590400000"><a href="https://souheil-mouhajir.github.io/two-capitals-one-chamber/"><span class="tv" style="width:88%"><img src="images/tvs/portable.webp" alt=""><span class="screen" style="left:8.8%;top:43.8%;width:62.8%;height:43.8%"><img src="images/important-votes.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Two capitals, one chamber</span><span class="d">Morocco and Algeria in the United Nations: 5,086 votes and 10,069 speeches, 1962 to 2025.</span></span></a></li>
-
-<li data-index="2" data-listing-date-sort="1791504000000"><a href="https://souheil-mouhajir.github.io/money-sent-home/"><span class="tv" style="width:100%"><img src="images/tvs/grey.webp" alt=""><span class="screen" style="left:9.3%;top:13.3%;width:60%;height:71.9%"><img src="images/money-sent-home.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Money sent home</span><span class="d">What remittances do for child survival in 115 economies once income is taken into account.</span></span></a></li>
-
-<li data-index="3" data-listing-date-sort="1796688000000"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/cold-war/"><span class="tv" style="width:78%"><img src="images/tvs/combo.webp" alt=""><span class="screen" style="left:10.2%;top:7.4%;width:78.4%;height:58.5%"><img src="images/cold-war.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Can a model hear the end of the Cold War?</span><span class="d">A classifier that tells UN speeches given before 1991 from later ones with 86 percent accuracy.</span></span></a></li>
-
-<li data-index="4" data-listing-date-sort="1794873600000"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/co2-and-income/"><span class="tv" style="width:100%"><img src="images/tvs/brown.webp" alt=""><span class="screen" style="left:8.7%;top:11.8%;width:69.5%;height:79.1%"><img src="images/co2-and-income.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Does growth still mean carbon?</span><span class="d">In 164 countries, 1 percent more income per person goes with about 1.05 percent more CO2.</span></span></a></li>
-
-<li data-index="5" data-listing-date-sort="1794441600000"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/accessible-map/"><span class="tv" style="width:96%"><img src="images/tvs/dial.webp" alt=""><span class="screen" style="left:8.2%;top:12.3%;width:61.9%;height:61.4%"><img src="images/accessible-map.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Where Morocco's jobs are missing</span><span class="d">Unemployment in the 12 regions, redrawn so that color blind readers can use the map.</span></span></a></li>
-
-<li data-index="6" data-listing-date-sort="1790899200000"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/health-gap/"><span class="tv" style="width:74%"><img src="images/tvs/orange.webp" alt=""><span class="screen" style="left:7.5%;top:49.5%;width:57.1%;height:37.6%"><img src="images/health-gap.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Closing the health gap across the Mediterranean</span><span class="d">The life expectancy gap between five countries on each shore fell from 24.6 to 8.9 years between 1952 and 2025.</span></span></a></li>
-
-<li data-index="7" data-listing-date-sort="1790726400000"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/zelda/"><span class="tv" style="width:98%"><img src="images/tvs/black.webp" alt=""><span class="screen" style="left:5.5%;top:9.8%;width:68.4%;height:85.3%"><img src="images/zelda.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Does Zelda sell the console?</span><span class="d">How far one game series reaches into the audience of each Nintendo console.</span></span></a></li>
-
-<li data-index="8"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/uncertainty/"><span class="tv" style="width:92%"><img src="images/tvs/small.webp" alt=""><span class="screen" style="left:6.4%;top:7.3%;width:67.7%;height:86.2%"><img src="images/uncertainty.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">How sure are we about carbon and income?</span><span class="d">Confidence intervals, prediction intervals and a bootstrap of the income slope.</span></span></a></li>
-
-<li data-index="9"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/unemployment-map/"><span class="tv" style="width:84%"><img src="images/tvs/cube.webp" alt=""><span class="screen" style="left:11.6%;top:9.8%;width:77%;height:55.4%"><img src="images/unemployment-map.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">The unemployment map, first version</span><span class="d">Census unemployment in the 12 regions of Morocco, mapped from the 2024 census.</span></span></a></li>
-
-<li data-index="10"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/share-prices/"><span class="tv" style="width:78%"><img src="images/tvs/combo.webp" alt=""><span class="screen" style="left:10.2%;top:7.4%;width:78.4%;height:58.5%"><img src="images/share-prices.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Five technology share prices</span><span class="d">Apple, Amazon, Google, IBM and Microsoft from 2000 to 2010, with annotated charts.</span></span></a></li>
-
-<li data-index="11"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/chart-redesign/"><span class="tv" style="width:100%"><img src="images/tvs/brown.webp" alt=""><span class="screen" style="left:8.7%;top:11.8%;width:69.5%;height:79.1%"><img src="images/chart-redesign.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Redesigning a misleading chart</span><span class="d">A 2012 Fox Business tax chart, its lie factor and an honest version.</span></span></a></li>
-
-<li data-index="12"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/food-price-wrangling/"><span class="tv" style="width:96%"><img src="images/tvs/dial.webp" alt=""><span class="screen" style="left:8.2%;top:12.3%;width:61.9%;height:61.4%"><img src="images/food-price-wrangling.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Cleaning the Mauritania price data</span><span class="d">Food prices cleaned, grouped by region and set against world commodity prices.</span></span></a></li>
-
-<li data-index="13"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/food-prices/"><span class="tv" style="width:74%"><img src="images/tvs/orange.webp" alt=""><span class="screen" style="left:7.5%;top:49.5%;width:57.1%;height:37.6%"><img src="images/food-prices.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Food prices in Mauritania</span><span class="d">World Food Programme prices from 34 markets, 2003 to 2023.</span></span></a></li>
-
-<li data-index="14"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/three-views/"><span class="tv" style="width:98%"><img src="images/tvs/black.webp" alt=""><span class="screen" style="left:5.5%;top:9.8%;width:68.4%;height:85.3%"><img src="images/three-views.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Three views of life expectancy</span><span class="d">The same data in a histogram, a scatter plot and a heatmap.</span></span></a></li>
-
-<li data-index="15"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/life-expectancy/"><span class="tv" style="width:92%"><img src="images/tvs/small.webp" alt=""><span class="screen" style="left:6.4%;top:7.3%;width:67.7%;height:86.2%"><img src="images/life-expectancy.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Life expectancy across countries</span><span class="d">A first look at the Gapminder file, 1800 to 2024.</span></span></a></li>
+<li data-index="1" data-listing-date-sort="1791590400000" data-skills="Python|Statistics|Text analysis"><a href="https://souheil-mouhajir.github.io/two-capitals-one-chamber/"><span class="tv" style="width:88%"><img src="images/tvs/portable.webp" alt=""><span class="screen" style="left:8.8%;top:43.8%;width:62.8%;height:43.8%"><img src="images/important-votes.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Two capitals, one chamber</span><span class="d">Morocco and Algeria in the United Nations: 5,086 votes and 10,069 speeches, 1962 to 2025.</span><span class="s">Python, Statistics, Text analysis</span></span></a></li>
 
 </ul>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
+</section>
+<section id="academic" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="academic">Academic</h2>
+<p>Projects from my data science courses at GW: DATS 1001, Data Science for All, and DATS 2102, Data Visualization for Data Science.</p>
+<div id="listing-academic" class="quarto-listing quarto-listing-container-custom">
+<ul class="tvs list">
+
+<li data-index="0" data-listing-date-sort="1796774400000" data-skills="Python|Maps|Statistics"><a href="https://souheil-mouhajir.github.io/new-moroccans/"><span class="tv" style="width:100%"><img src="images/tvs/grey.webp" alt=""><span class="screen" style="left:9.3%;top:13.3%;width:60%;height:71.9%"><img src="images/new-moroccans.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Where did the new Moroccans go?</span><span class="d">Morocco gained 2.98 million people between 2014 and 2024. In 22 of its 75 provinces, the population fell.</span><span class="s"><b>DATS 2102</b> Python, Maps, Statistics</span></span></a></li>
+
+<li data-index="1" data-listing-date-sort="1791504000000" data-skills="R|Python|Regression"><a href="https://souheil-mouhajir.github.io/money-sent-home/"><span class="tv" style="width:78%"><img src="images/tvs/combo.webp" alt=""><span class="screen" style="left:10.2%;top:7.4%;width:78.4%;height:58.5%"><img src="images/money-sent-home.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Money sent home</span><span class="d">What remittances do for child survival in 115 economies once income is taken into account. Final project with Sarah Gonzalez and Brian Lee.</span><span class="s"><b>DATS 1001</b> R, Python, Regression</span></span></a></li>
+
+<li data-index="2" data-listing-date-sort="1796688000000" data-skills="Python|Machine learning|Text analysis"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/cold-war/"><span class="tv" style="width:100%"><img src="images/tvs/brown.webp" alt=""><span class="screen" style="left:8.7%;top:11.8%;width:69.5%;height:79.1%"><img src="images/cold-war.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Can a model hear the end of the Cold War?</span><span class="d">A classifier that tells UN speeches given before 1991 from later ones with 86 percent accuracy.</span><span class="s"><b>DATS 2102</b> Python, Machine learning, Text analysis</span></span></a></li>
+
+<li data-index="3" data-listing-date-sort="1794873600000" data-skills="Python|Regression"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/co2-and-income/"><span class="tv" style="width:96%"><img src="images/tvs/dial.webp" alt=""><span class="screen" style="left:8.2%;top:12.3%;width:61.9%;height:61.4%"><img src="images/co2-and-income.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Does growth still mean carbon?</span><span class="d">In 164 countries, 1 percent more income per person goes with about 1.05 percent more CO2.</span><span class="s"><b>DATS 2102</b> Python, Regression</span></span></a></li>
+
+<li data-index="4" data-listing-date-sort="1794441600000" data-skills="Python|Maps"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/accessible-map/"><span class="tv" style="width:74%"><img src="images/tvs/orange.webp" alt=""><span class="screen" style="left:7.5%;top:49.5%;width:57.1%;height:37.6%"><img src="images/accessible-map.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Where Morocco's jobs are missing</span><span class="d">Unemployment in the 12 regions, redrawn so that color blind readers can use the map.</span><span class="s"><b>DATS 2102</b> Python, Maps</span></span></a></li>
+
+<li data-index="5" data-listing-date-sort="1790899200000" data-skills="Python|Statistics|Interactive charts"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/health-gap/"><span class="tv" style="width:98%"><img src="images/tvs/black.webp" alt=""><span class="screen" style="left:5.5%;top:9.8%;width:68.4%;height:85.3%"><img src="images/health-gap.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Closing the health gap across the Mediterranean</span><span class="d">The life expectancy gap between five countries on each shore fell from 24.6 to 8.9 years between 1952 and 2025.</span><span class="s"><b>DATS 2102</b> Python, Statistics, Interactive charts</span></span></a></li>
+
+<li data-index="6" data-listing-date-sort="1790726400000" data-skills="Python|Statistics"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/zelda/"><span class="tv" style="width:92%"><img src="images/tvs/small.webp" alt=""><span class="screen" style="left:6.4%;top:7.3%;width:67.7%;height:86.2%"><img src="images/zelda.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Does Zelda sell the console?</span><span class="d">How far one game series reaches into the audience of each Nintendo console.</span><span class="s"><b>DATS 2102</b> Python, Statistics</span></span></a></li>
+
+<li data-index="7" data-skills="Python|Regression|Statistics"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/uncertainty/"><span class="tv" style="width:84%"><img src="images/tvs/cube.webp" alt=""><span class="screen" style="left:11.6%;top:9.8%;width:77%;height:55.4%"><img src="images/uncertainty.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">How sure are we about carbon and income?</span><span class="d">Confidence intervals, prediction intervals and a bootstrap of the income slope.</span><span class="s"><b>DATS 2102</b> Python, Regression, Statistics</span></span></a></li>
+
+<li data-index="8" data-skills="Python|Maps|Interactive charts"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/unemployment-map/"><span class="tv" style="width:78%"><img src="images/tvs/combo.webp" alt=""><span class="screen" style="left:10.2%;top:7.4%;width:78.4%;height:58.5%"><img src="images/unemployment-map.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">The unemployment map, first version</span><span class="d">Census unemployment in the 12 regions of Morocco, mapped from the 2024 census.</span><span class="s"><b>DATS 2102</b> Python, Maps, Interactive charts</span></span></a></li>
+
+<li data-index="9" data-skills="Python|Chart design"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/share-prices/"><span class="tv" style="width:100%"><img src="images/tvs/brown.webp" alt=""><span class="screen" style="left:8.7%;top:11.8%;width:69.5%;height:79.1%"><img src="images/share-prices.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Five technology share prices</span><span class="d">Apple, Amazon, Google, IBM and Microsoft from 2000 to 2010, with annotated charts.</span><span class="s"><b>DATS 2102</b> Python, Chart design</span></span></a></li>
+
+<li data-index="10" data-skills="Python|Chart design"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/chart-redesign/"><span class="tv" style="width:96%"><img src="images/tvs/dial.webp" alt=""><span class="screen" style="left:8.2%;top:12.3%;width:61.9%;height:61.4%"><img src="images/chart-redesign.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Redesigning a misleading chart</span><span class="d">A 2012 Fox Business tax chart, its lie factor and an honest version.</span><span class="s"><b>DATS 2102</b> Python, Chart design</span></span></a></li>
+
+<li data-index="11" data-skills="Python|Data cleaning"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/food-price-wrangling/"><span class="tv" style="width:74%"><img src="images/tvs/orange.webp" alt=""><span class="screen" style="left:7.5%;top:49.5%;width:57.1%;height:37.6%"><img src="images/food-price-wrangling.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Cleaning the Mauritania price data</span><span class="d">Food prices cleaned, grouped by region and set against world commodity prices.</span><span class="s"><b>DATS 2102</b> Python, Data cleaning</span></span></a></li>
+
+<li data-index="12" data-skills="Python"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/food-prices/"><span class="tv" style="width:98%"><img src="images/tvs/black.webp" alt=""><span class="screen" style="left:5.5%;top:9.8%;width:68.4%;height:85.3%"><img src="images/food-prices.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Food prices in Mauritania</span><span class="d">World Food Programme prices from 34 markets, 2003 to 2023.</span><span class="s"><b>DATS 2102</b> Python</span></span></a></li>
+
+<li data-index="13" data-skills="Python|Chart design"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/three-views/"><span class="tv" style="width:92%"><img src="images/tvs/small.webp" alt=""><span class="screen" style="left:6.4%;top:7.3%;width:67.7%;height:86.2%"><img src="images/three-views.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Three views of life expectancy</span><span class="d">The same data in a histogram, a scatter plot and a heatmap.</span><span class="s"><b>DATS 2102</b> Python, Chart design</span></span></a></li>
+
+<li data-index="14" data-skills="Python"><a href="https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/life-expectancy/"><span class="tv" style="width:84%"><img src="images/tvs/cube.webp" alt=""><span class="screen" style="left:11.6%;top:9.8%;width:77%;height:55.4%"><img src="images/life-expectancy.jpg" alt="" loading="lazy"></span></span><span class="words"><span class="t listing-title">Life expectancy across countries</span><span class="d">A first look at the Gapminder file, 1800 to 2024.</span><span class="s"><b>DATS 2102</b> Python</span></span></a></li>
+
+</ul>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
 </div>
 <figure class="votes figure">
 <svg viewbox="0 0 1168 134" role="img" aria-label="Dot chart of 5,086 UN votes by year, with the 88 votes where Morocco and Algeria opposed each other in red">
@@ -1106,6 +1147,7 @@ Each square is a UN General Assembly vote in which both Morocco and Algeria took
     </div>
   </div>
 </footer>
+<script src="skills.js"></script>
 
 
 

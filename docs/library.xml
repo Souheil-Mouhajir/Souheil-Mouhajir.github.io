@@ -32,7 +32,7 @@
 <p>The chart misleads because of who receives the money. Remittances go to poorer countries, and poverty raises child mortality by itself. The two effects cancel out.</p>
 <p>When countries with similar income are compared, the correlation becomes -0.41. Each extra percentage point of remittances in GDP goes with about 0.8 fewer deaths per 1,000 children. The odds of missing the UN target for child survival are 43 percent lower in the economies that depend on remittances.</p>
 <p>These numbers describe an association in one year, 2022. They do not prove that remittances save lives. They do show that the raw correlation is the wrong number to quote.</p>
-<p>I led the analysis for a team project at GW. The dashboard, <a href="https://souheil-mouhajir.github.io/money-sent-home/">Money sent home</a>, has the 115 economies and the data.</p>
+<p>I led the analysis for the DATS 1001 final project at GW, with Sarah Gonzalez and Brian Lee. We first ran it in R. The dashboard, <a href="https://souheil-mouhajir.github.io/money-sent-home/">Money sent home</a>, has the 115 economies and the data.</p>
 
 
 

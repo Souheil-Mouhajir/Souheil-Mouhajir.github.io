@@ -137,7 +137,18 @@ body.home.dark .navbar .nav-link, .dark .scene .intro, .dark .library .label, .d
 .data-page #title-block-header, .data-page .votes { padding: 0 24px; }
 .wall { background: #4b4f55; padding: 34px 24px 10px; }
 .wall h2, .wall .quarto-listing { max-width: 1240px; margin: 0 auto; padding: 0; color: white; }
-.data-page .wall h2 { margin-bottom: 22px; }
+.data-page .wall h2 { margin-bottom: 4px; border: 0; font-size: 1.9rem; }
+.wall section { max-width: 1240px; margin: 0 auto; }
+.wall section + section { margin-top: 22px; }
+.wall section > p { color: #e4e4e4; margin: 0 0 26px; max-width: 44rem; }
+.data-page #skills { max-width: 1112px; margin: 0 auto 26px; padding: 0; }
+@media (max-width: 1160px) { .data-page #skills { padding: 0 24px; } }
+.data-page #skills p { margin: 0 0 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips button { font: inherit; font-size: 1rem; min-height: 40px; padding: 4px 14px; border: 1px solid currentColor; border-radius: 3px; background: none; color: inherit; cursor: pointer; }
+.chips button[aria-pressed="true"] { background: #4b4f55; border-color: #4b4f55; color: white; }
+#listing-fun .tvs, #fun .tvs { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 900px; }
+.tvs .s { display: block; margin-top: 5px; font-size: .92rem; color: #c9d3de; }
 .wall + .votes, .wall ~ .votes { margin-top: 56px; }
 .tvs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 10px; }
 .tvs li { display: grid; grid-template-rows: subgrid; grid-row: span 2; }

@@ -2,15 +2,36 @@
 title: "Data room"
 page-layout: full
 body-classes: data-page
+include-after-body:
+  text: '<script src="skills.js"></script>'
 listing:
-  id: projects
-  contents: [projects.yml, class.yml]
-  template: _templates/tvs.ejs
-  sort: false
+  - id: fun
+    contents: fun.yml
+    template: _templates/tvs.ejs
+    sort: false
+  - id: academic
+    contents: academic.yml
+    template: _templates/tvs.ejs
+    sort: false
 ---
 
+::: {#skills}
+I work in Python, R and Stata.
+:::
+
 :::: {.wall}
-::: {#projects}
+## For fun {.unnumbered}
+
+Projects I started outside class.
+
+::: {#fun}
+:::
+
+## Academic {.unnumbered}
+
+Projects from my data science courses at GW: DATS 1001, Data Science for All, and DATS 2102, Data Visualization for Data Science.
+
+::: {#academic}
 :::
 ::::
 

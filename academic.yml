@@ -1,70 +1,112 @@
+- title: "Where did the new Moroccans go?"
+  description: "Morocco gained 2.98 million people between 2014 and 2024. In 22 of its 75 provinces, the population fell."
+  date: 2026-12-09
+  path: https://souheil-mouhajir.github.io/new-moroccans/
+  image: images/new-moroccans.jpg
+  source: Census data
+  course: DATS 2102
+  skills: [Python, Maps, Statistics]
+- title: "Money sent home"
+  description: "What remittances do for child survival in 115 economies once income is taken into account. Final project with Sarah Gonzalez and Brian Lee."
+  date: 2026-10-09
+  path: https://souheil-mouhajir.github.io/money-sent-home/
+  image: images/money-sent-home.jpg
+  source: World Bank data
+  course: DATS 1001
+  skills: [R, Python, Regression]
 - title: "Can a model hear the end of the Cold War?"
   description: "A classifier that tells UN speeches given before 1991 from later ones with 86 percent accuracy."
   date: 2026-12-08
   path: https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/cold-war/
   image: images/cold-war.jpg
   source: UN speeches
+  course: DATS 2102
+  skills: [Python, Machine learning, Text analysis]
 - title: "Does growth still mean carbon?"
   description: "In 164 countries, 1 percent more income per person goes with about 1.05 percent more CO2."
   date: 2026-11-17
   path: https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/co2-and-income/
   image: images/co2-and-income.jpg
   source: Our World in Data
+  course: DATS 2102
+  skills: [Python, Regression]
 - title: "Where Morocco's jobs are missing"
   description: "Unemployment in the 12 regions, redrawn so that color blind readers can use the map."
   date: 2026-11-12
   path: https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/accessible-map/
   image: images/accessible-map.jpg
   source: Census data
+  course: DATS 2102
+  skills: [Python, Maps]
 - title: "Closing the health gap across the Mediterranean"
   description: "The life expectancy gap between five countries on each shore fell from 24.6 to 8.9 years between 1952 and 2025."
   date: 2026-10-02
   path: https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/health-gap/
   image: images/health-gap.jpg
   source: Gapminder
+  course: DATS 2102
+  skills: [Python, Statistics, Interactive charts]
 - title: "Does Zelda sell the console?"
   description: "How far one game series reaches into the audience of each Nintendo console."
   date: 2026-09-30
   path: https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/zelda/
   image: images/zelda.jpg
   source: Sales data
+  course: DATS 2102
+  skills: [Python, Statistics]
 - title: "How sure are we about carbon and income?"
   description: "Confidence intervals, prediction intervals and a bootstrap of the income slope."
   path: https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/uncertainty/
   image: images/uncertainty.jpg
   source: Our World in Data
+  course: DATS 2102
+  skills: [Python, Regression, Statistics]
 - title: "The unemployment map, first version"
   description: "Census unemployment in the 12 regions of Morocco, mapped from the 2024 census."
   path: https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/unemployment-map/
   image: images/unemployment-map.jpg
   source: Census data
+  course: DATS 2102
+  skills: [Python, Maps, Interactive charts]
 - title: "Five technology share prices"
   description: "Apple, Amazon, Google, IBM and Microsoft from 2000 to 2010, with annotated charts."
   path: https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/share-prices/
   image: images/share-prices.jpg
   source: Share prices
+  course: DATS 2102
+  skills: [Python, Chart design]
 - title: "Redesigning a misleading chart"
   description: "A 2012 Fox Business tax chart, its lie factor and an honest version."
   path: https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/chart-redesign/
   image: images/chart-redesign.jpg
   source: Tax rates
+  course: DATS 2102
+  skills: [Python, Chart design]
 - title: "Cleaning the Mauritania price data"
   description: "Food prices cleaned, grouped by region and set against world commodity prices."
   path: https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/food-price-wrangling/
   image: images/food-price-wrangling.jpg
   source: World Food Programme, IMF
+  course: DATS 2102
+  skills: [Python, Data cleaning]
 - title: "Food prices in Mauritania"
   description: "World Food Programme prices from 34 markets, 2003 to 2023."
   path: https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/food-prices/
   image: images/food-prices.jpg
   source: World Food Programme
+  course: DATS 2102
+  skills: [Python]
 - title: "Three views of life expectancy"
   description: "The same data in a histogram, a scatter plot and a heatmap."
   path: https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/three-views/
   image: images/three-views.jpg
   source: Gapminder
+  course: DATS 2102
+  skills: [Python, Chart design]
 - title: "Life expectancy across countries"
   description: "A first look at the Gapminder file, 1800 to 2024."
   path: https://souheil-mouhajir.github.io/data-visualization-portfolio/assignments/life-expectancy/
   image: images/life-expectancy.jpg
   source: Gapminder
+  course: DATS 2102
+  skills: [Python]
