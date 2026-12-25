@@ -6,6 +6,14 @@
   source: Census data
   course: DATS 2102
   skills: [Python, Maps, Statistics]
+- title: "Which African Union treaties do states ratify?"
+  description: "18 treaties and 55 states, from the AU status lists. The median state has ratified 14 of them, Morocco 8."
+  date: 2026-12-25
+  path: https://souheil-mouhajir.github.io/african-union-treaties/
+  image: images/african-union-treaties.jpg
+  source: African Union
+  course: DATS 2102
+  skills: [Python, Data cleaning, Interactive charts]
 - title: "Money sent home"
   description: "What remittances do for child survival in 115 economies once income is taken into account. Final project with Sarah Gonzalez and Brian Lee."
   date: 2026-10-09
